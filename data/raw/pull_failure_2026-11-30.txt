@@ -1,0 +1,50 @@
+Data pull incomplete (tips_10y_real, bkeven_10y); no brief generated.
+
+pull_data.py --daily ran cleanly (exit 2, the designed fail-closed exit --
+not a crash) and pulled row_date=2026-11-27 (Friday's post-Thanksgiving
+half-day close). Every other Tier 1 series filled within its allowed lag,
+including the UST 3m/2y/10y/30y curve, DXY, and equities.
+
+Two series exceeded their allowed lag:
+
+  - tips_10y_real (FRED DFII10): latest published obs is still 2026-11-25,
+    2 trading days stale against row_date 2026-11-27 (max allowed lag 1).
+  - bkeven_10y (derived = DGS10 - DFII10): stale for the same reason --
+    downstream of DFII10, not fetched independently.
+
+Confirmed via direct curl (fredgraph.csv?id=DFII10, default curl UA per
+the known FRED quirk) that this is a genuine FRED publication gap, not a
+blocked host: FRED responded 200 with real data through 2026-11-25 for
+DFII10 and nothing for 2026-11-26 or 2026-11-27. By contrast, T10YIE (the
+cross-check breakeven series) already has a 2026-11-27 observation
+(2.15) -- DFII10 specifically is the slow one, same pattern as every
+prior occurrence.
+
+This is at least the seventh occurrence of this same DFII10 stall
+pattern this system has hit (2026-08-24, 2026-09-09, 2026-10-13,
+2026-10-14, 2026-11-12, 2026-11-13, now 2026-11-30), and the backlog item
+flagging it for a structural fix at monthly review (longer allowed lag
+for TIPS-derived series, or a documented fallback source) is still open
+and unresolved -- this occurrence is additional evidence it's overdue,
+not a new finding.
+
+Fail-closed per CLAUDE.md §4: no analysis, no narrative, no
+claims-ledger reconciliation performed today. CL-0075 (due 2026-12-01)
+rolls forward unaffected by its own test, which depends on SMH closes
+already in macro_series.csv rather than today's narrative. All open
+claims will be reconciled against today's state once it exists, on the
+next successful run.
+
+Committed alongside this notice: macro_series.csv received its normal
+append-only fill -- the 2026-11-25 row's late-publishing cells (hy_oas,
+ig_oas, fed_bs, tga) filled in, a 2026-11-26 (Thanksgiving holiday) row
+added with only the week's carry-forward OAS prints, and a 2026-11-27
+row added with the UST curve, DXY, and equities that cleared validation.
+tips_10y_real, bkeven_10y, hy_oas, ig_oas, sofr, fed_bs, on_rrp, and tga
+on the 2026-11-27 row remain blank pending their normal publication lag
+and will fill on a later run, per §14's "a fill, never an overwrite"
+rule. This is routine data-pipeline behavior, independent of today's
+fail-closed decision.
+
+Next run should retry the pull; if DFII10 has posted by then, the brief
+resumes normally, covering since Friday's close per §4E's Monday rule.
