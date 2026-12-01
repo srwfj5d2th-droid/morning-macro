@@ -1,6 +1,6 @@
 # Curriculum Tracker
 
-Current position: **Curriculum complete — Unit 8 segment 8 (capstone) taught 2026-11-18; reinforcing from here.** All eight units of the §7 CFP→CFA sequence are now taught at least once; the brief reinforces these tools against live data per the reinforcement rule rather than introducing new segments. Most recent reinforcement: Unit 3 segment 4 (R), 2026-11-26. (No segments on 10-13/10-14 or 11-12/11-13: all four runs failed closed on data gaps.)
+Current position: **Curriculum complete — Unit 8 segment 8 (capstone) taught 2026-11-18; reinforcing from here.** All eight units of the §7 CFP→CFA sequence are now taught at least once; the brief reinforces these tools against live data per the reinforcement rule rather than introducing new segments. Most recent reinforcement: Unit 8 segment 8 (R), 2026-12-01. (No segments on 10-13/10-14, 11-12/11-13, or 11-30: all five runs failed closed on data gaps.)
 
 | Date | Unit | Segment | Concept taught | Anchored to |
 |---|---|---|---|---|
@@ -131,9 +131,10 @@ Current position: **Curriculum complete — Unit 8 segment 8 (capstone) taught 2
 | Hierarchy splits three ways — rates, credit, and breadth each answer a different question; match the signal to the question instead of picking one winner | 2026-11-11 |
 | A fourth vote (the dollar) joins the hierarchy — FX tends to side with rates, not credit, since both price off the same real-rate input; moving together isn't independent confirmation | 2026-11-16 |
 | Commodities join the vote, but mechanically — gold and copper are dollar-priced, so a move in both often confirms the dollar rather than casting an independent vote on global growth | 2026-11-20 (R) |
-| The hierarchy-of-evidence habit, applied end to end (Unit 8 capstone) — when rates, credit, the dollar, and breadth all finally agree, that agreement outranks the size of any single day's number | 2026-11-18 |
+| The hierarchy-of-evidence habit, applied end to end (Unit 8 capstone) — when rates, credit, the dollar, and breadth all finally agree, that agreement outranks the size of any single day's number | 2026-12-01 (R) |
 | When agreement doesn't last — reapplying the hierarchy the very next session; confirmation has to be checked fresh each morning, not assumed to hold | 2026-11-19 (R) |
 | Same assets falling, different reason — gold and copper fell again without the dollar doing the work this time; check the mechanism fresh each session instead of assuming yesterday's explanation still fits because the price action looks alike | 2026-11-23 (R) |
 | Breadth, applied to an up day — a narrow rally (index vs. average) is the opposite-direction case of segments 1-2's concentrated-selling tool | 2026-11-24 (R) |
 | Dispersion isn't a credit signal until OAS says so (Unit 3 segment 4) — a severe, concentrated chip/AI-hardware selloff (SMH −7.27%, ADI/HPE/MU all down double digits) with HY and IG OAS both easing, not widening, is a live case for checking whether credit actually moved before reading a sector swing as systemic risk | 2026-11-25 (R) |
 | OAS tie-breaker, reapplied the very next morning — the same cap-weighted/narrow selloff pattern, but credit's answer flips from easing to widening; re-run the test fresh, don't recycle yesterday's conclusion | 2026-11-26 (R) |
+| A split vote is its own answer (Unit 8 capstone, reapplied) — equities and credit leaning risk-on while breadth and the dollar don't is a 2-2 split, not a win; the honest regime call on a split vote is "mixed"/"diverging," never rounded up to "confirming" because the index closed up | 2026-12-01 (R) |
