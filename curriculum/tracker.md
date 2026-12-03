@@ -1,6 +1,6 @@
 # Curriculum Tracker
 
-Current position: **Curriculum complete — Unit 8 segment 8 (capstone) taught 2026-11-18; reinforcing from here.** All eight units of the §7 CFP→CFA sequence are now taught at least once; the brief reinforces these tools against live data per the reinforcement rule rather than introducing new segments. Most recent reinforcement: Unit 8 segment 7 (R), 2026-12-02. (No segments on 10-13/10-14, 11-12/11-13, or 11-30: all five runs failed closed on data gaps.)
+Current position: **Curriculum complete — Unit 8 segment 8 (capstone) taught 2026-11-18; reinforcing from here.** All eight units of the §7 CFP→CFA sequence are now taught at least once; the brief reinforces these tools against live data per the reinforcement rule rather than introducing new segments. Most recent reinforcement: Unit 1 segment 9 (R), 2026-12-03 — Unit 1's first reinforcement since its 2026-08-28 capstone. (No segments on 10-13/10-14, 11-12/11-13, or 11-30: all five runs failed closed on data gaps.)
 
 | Date | Unit | Segment | Concept taught | Anchored to |
 |---|---|---|---|---|
@@ -141,3 +141,4 @@ Current position: **Curriculum complete — Unit 8 segment 8 (capstone) taught 2
 | OAS tie-breaker, reapplied the very next morning — the same cap-weighted/narrow selloff pattern, but credit's answer flips from easing to widening; re-run the test fresh, don't recycle yesterday's conclusion | 2026-11-26 (R) |
 | A split vote is its own answer (Unit 8 capstone, reapplied) — equities and credit leaning risk-on while breadth and the dollar don't is a 2-2 split, not a win; the honest regime call on a split vote is "mixed"/"diverging," never rounded up to "confirming" because the index closed up | 2026-12-01 (R) |
 | Commodities join the vote, but mechanically — gold and copper are dollar-priced, so a move in both often confirms the dollar rather than casting an independent vote on global growth | 2026-12-02 (R) |
+| 2026-12-03 | 1 | 9 (R) | Flattening isn't inverting — the curve's recession track record (4 of 5 genuine 2s10s inversion cycles since 1976 followed by a recession within ~3 years) only starts once the spread actually crosses zero, not while it's merely narrowing toward it | 2s10s narrowed a fourth straight session to +22bp (still comfortably positive) on a day DXY posted this run's largest flag (z +2.64) and chips sold off broadly (8 names, Movers) while credit eased and breadth improved — used to stop a flattening curve from being read as the inversion track record already in force |

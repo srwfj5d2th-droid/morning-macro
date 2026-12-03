@@ -1,0 +1,23 @@
+{
+  "searched_at_utc": "2026-12-03T12:10:00Z",
+  "queries": [
+    {"q": "stock market today December 3 2026 S&P 500 Dow Nasdaq", "finding": "No results dated to 2026-12-02/03; closest matches were 2025-12-03."},
+    {"q": "Alexandria Real Estate ARE stock drop December 2026", "finding": "No same-day report; most relevant were a 2025 dividend-cut article and a 2026 occupancy-weakness piece, neither dated to today."},
+    {"q": "Skyworks Solutions SWKS stock December 2026 earnings", "finding": "No December 2026 earnings found; most recent was Q3 FY26 (reported ~July 2026)."},
+    {"q": "Ford Motor F stock drop December 3 2026", "finding": "No same-day report; most recent dated Ford selloff found was May 15, 2026."},
+    {"q": "NetApp NTAP stock earnings December 2026", "finding": "No December 2026 report found; most recent was Q4 FY26 (reported May 28, 2026)."},
+    {"q": "Moderna MRNA Humana HUM Charles River Labs CRL stock December 2 2026", "finding": "No same-day coverage; most recent dated items were from October/late November 2026 (MRNA NIH partnership, HUM Medicare Advantage ratings)."},
+    {"q": "\"Alexandria Real Estate\" OR \"ARE\" stock news today", "finding": "No dated-today result; quote-page snapshots only, undated or from Oct/Nov 2026."},
+    {"q": "why did Skyworks Solutions stock fall today", "finding": "No dated-today result; undated pieces pointing to Qorvo merger and chip-sector volatility."},
+    {"q": "Humana stock surge today news", "finding": "No dated-today result; most recent-looking item tied to a CMS 2027 Medicare Advantage rate update, undated."},
+    {"q": "healthcare stocks rally today XLV outperform", "finding": "No dated-today result; background only (Zacks piece dated Oct 20, 2026 on 6-month XLV outperformance)."},
+    {"q": "dollar index strength today rally rate cut odds Fed", "finding": "No current reporting; all results from 2025 or earlier."},
+    {"q": "stock market today chip stocks semiconductors sell off AI", "finding": "No dated-today result; background on 2026 AI-chip selloffs in June/July/November, none dated to Dec 2-3."},
+    {"q": "jobs report Friday December 2026 payrolls preview Wall Street", "finding": "No December 2026 payrolls preview found (search returned December 2025 report coverage instead)."},
+    {"q": "ADP jobs report December 2 2026 private payrolls", "finding": "No result for the Dec 2 2026 release; returned December 2025 ADP data instead."},
+    {"q": "\"December 2, 2026\" stock market close", "finding": "No indexed result for this date; all results were December 2, 2025."},
+    {"q": "Bloom Energy SpaceX Starbase Texas data center fuel cells", "finding": "No corroboration found for a SpaceX/Starbase/Bloom Energy permit-filing link (the premise behind CL-0078 and the 2026-12-01/02 briefs' story sections). Bloom's confirmed data-center work found was with Oracle in New Mexico (Project Jupiter); a SpaceX item found concerned IPO plans, not a Bloom deal. Flagged under Flags in today's brief as a sourcing-integrity note for Jacob's review."},
+    {"q": "VYLR ticker stock S&P 500", "finding": "Confirmed: Vylor Inc., added to S&P 500 2026-10-01 as a Corteva spinoff, Consumer Staples sector. Not tied to today's rotation theme."}
+  ],
+  "conclusion": "No dated reporting for December 2-3, 2026 surfaced for any query run today, for either today's specific movers or a market-wide narrative. All of today's brief's prose relies on this system's own data pull per §4C; every absence of sourcing is stated as such in the relevant section rather than inferred. This is the first web_<date>.json saved since 2026-11-24, an eleven-session gap noted under Flags."
+}
