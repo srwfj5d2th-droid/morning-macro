@@ -1,6 +1,6 @@
 # Curriculum Tracker
 
-Current position: **Curriculum complete — Unit 8 segment 8 (capstone) taught 2026-11-18; reinforcing from here.** All eight units of the §7 CFP→CFA sequence are now taught at least once; the brief reinforces these tools against live data per the reinforcement rule rather than introducing new segments. Most recent reinforcement: Unit 1 segment 9 (R), 2026-12-03 — Unit 1's first reinforcement since its 2026-08-28 capstone. (No segments on 10-13/10-14, 11-12/11-13, or 11-30: all five runs failed closed on data gaps.)
+Current position: **Curriculum complete — Unit 8 segment 8 (capstone) taught 2026-11-18; reinforcing from here.** All eight units of the §7 CFP→CFA sequence are now taught at least once; the brief reinforces these tools against live data per the reinforcement rule rather than introducing new segments. Most recent reinforcement: Unit 6, 2026-12-04 — "priced in vs. still improving," using CL-0077's same-day confirmation as the live example. (No segments on 10-13/10-14, 11-12/11-13, or 11-30: all five runs failed closed on data gaps.)
 
 | Date | Unit | Segment | Concept taught | Anchored to |
 |---|---|---|---|---|
@@ -111,7 +111,7 @@ Current position: **Curriculum complete — Unit 8 segment 8 (capstone) taught 2
 | The dollar-cycle checklist (Unit 5 capstone) — size/yardstick, carry vs. safe-haven, who feels it first, does the rest of the data agree | 2026-10-12 |
 | Breadth — cap-weighted index vs. equal-weight average; concentrated vs. broad selling | 2026-10-15 |
 | Rotation vs. retreat — opposite index/average moves across days; credit as the tie-breaker | 2026-10-16 |
-| Priced in vs. still worsening — whether the underlying driver (here, the cost of credit) is still moving, not how the price feels | 2026-10-19 |
+| Priced in vs. still worsening/improving — whether the underlying driver is still moving, not how the price feels | 2026-12-04 (R) |
 | Breadth, applied to an up day — a narrow rally (index vs. average) is the opposite-direction case of segments 1-2's concentrated-selling tool | 2026-10-20 |
 | OAS as tie-breaker — a rate spike is only a risk spike if credit confirms it | 2026-10-20 (R) |
 | A beat today can still be a sell on tomorrow's guide — stock prices are forward-looking; a backward beat can lose to a weaker forward outlook | 2026-10-21 |
@@ -142,3 +142,4 @@ Current position: **Curriculum complete — Unit 8 segment 8 (capstone) taught 2
 | A split vote is its own answer (Unit 8 capstone, reapplied) — equities and credit leaning risk-on while breadth and the dollar don't is a 2-2 split, not a win; the honest regime call on a split vote is "mixed"/"diverging," never rounded up to "confirming" because the index closed up | 2026-12-01 (R) |
 | Commodities join the vote, but mechanically — gold and copper are dollar-priced, so a move in both often confirms the dollar rather than casting an independent vote on global growth | 2026-12-02 (R) |
 | 2026-12-03 | 1 | 9 (R) | Flattening isn't inverting — the curve's recession track record (4 of 5 genuine 2s10s inversion cycles since 1976 followed by a recession within ~3 years) only starts once the spread actually crosses zero, not while it's merely narrowing toward it | 2s10s narrowed a fourth straight session to +22bp (still comfortably positive) on a day DXY posted this run's largest flag (z +2.64) and chips sold off broadly (8 names, Movers) while credit eased and breadth improved — used to stop a flattening curve from being read as the inversion track record already in force |
+| 2026-12-04 | 6 | 3 (R) | Priced in vs. still improving, the mirror case — segment 3 (10-19) asked whether a cost that keeps climbing is "still worsening"; today asks the same question on the upside: does a stock still moving on an old story days later mean the market hadn't finished pricing it, or is it a fresh move needing its own reason? | The claims ledger confirmed CL-0077 two sessions early: PANW closed $461.91 Thursday, above its $425 confirm line, with CrowdStrike/Fortinet/Okta extending the same Monday-dated cybersecurity theme rather than fading — the group was still re-rating, not resting on an already-priced story |

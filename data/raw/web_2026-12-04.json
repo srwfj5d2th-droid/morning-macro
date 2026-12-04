@@ -1,0 +1,53 @@
+{
+  "searched_at_utc": "2026-12-04T11:55:00Z",
+  "queries": [
+    {
+      "q": "stock market today December 3 2026 dollar rally semiconductors",
+      "finding": "Mixed, inconsistent results; one Idéal Investisseur piece named Dec. 3 with chip-led gains but was flagged unreliable (inconsistent metadata); not used."
+    },
+    {
+      "q": "\"Thursday\" December 3 2026 stock market close recap S&P 500 Nasdaq Dow jobs report Friday",
+      "finding": "Multiple outlets (AP wire via NBC Palm Springs and others) dated Dec. 3, 2026: S&P 500 ~flat (+0.06%), Nasdaq +0.34% on chip strength (AMD, Micron named), Dow -0.20%. Same recap attributed a bitcoin selloff to renewed AI-cryptography concern; used in Story/Movers, with a caveat (see next query)."
+    },
+    {
+      "q": "NSA warning AI cryptography bitcoin encryption December 2026",
+      "finding": "No primary NSA statement found. Underlying concern traces to an Ethereum Foundation researcher's (Justin Drake) public 'bunker mode' warning, disputed by Johns Hopkins' Matthew Green and Blockstream's Adam Back ('dubious'); Axios (Dec 1, 2026) reported a new Cryptography Incident Review Group forming. Treated as contested in Story, not adopted as fact."
+    },
+    {
+      "q": "Palo Alto Networks CrowdStrike Fortinet Okta stock rally December 3 2026 cybersecurity encryption",
+      "finding": "No dated Dec. 3 article found specifically; pattern consistent with the Dec. 1-dated encryption-rumor theme (Yahoo Finance/Motley Fool) already in CL-0077, continuing via the AP wire recap above."
+    },
+    {
+      "q": "Biogen BIIB stock jump December 3 2026",
+      "finding": "No dated same-day reporting found; conflicting undated price snapshots. Not individually written up (cap reached); flagged as unexplained in Movers intro."
+    },
+    {
+      "q": "F5 Networks FFIV stock surge December 2026",
+      "finding": "No December 2026 coverage found; most results from Jan 2026 (Q1 FY26 earnings beat) or undated. Not individually written up; flagged as unexplained."
+    },
+    {
+      "q": "DexCom DXCM stock drop December 3 2026",
+      "finding": "No December 2026 coverage found; most recent dated item was a Nov. 6, 2026 Trefis note on an unrelated drop. Flagged as unexplained."
+    },
+    {
+      "q": "Coinbase COIN stock drop December 3 2026 bitcoin",
+      "finding": "No COIN-specific dated article, but consistent with the AP wire recap's bitcoin-selloff driver (used in Movers, with the contested-theme caveat)."
+    },
+    {
+      "q": "NXP Semiconductors Microchip stock rally December 2026 chip sector",
+      "finding": "No dated Dec. 3 coverage naming NXPI/MCHP specifically; the AP wire recap named AMD and Micron as the sector's drivers, used for the AMD mover entry instead."
+    },
+    {
+      "q": "hyperscaler AI datacenter debt issuance news December 2026 bond market",
+      "finding": "No December 2026 coverage; most recent dated items from May 2026 (Amazon's $37B issuance) or earlier. No fresh issuance news for today's Tier 3 touch."
+    },
+    {
+      "q": "November jobs report nonfarm payrolls preview December 4 2026 forecast Fed",
+      "finding": "Multiple outlets (Bloomberg/Axios, dated Nov. 30, 2026) converge on a ~90-94K consensus for November NFP, unemployment steady at 4.1%; used for Claims/Calendar framing (CL-0079, logged Thursday)."
+    },
+    {
+      "q": "dollar index DXY rally December 2026 Fed rate cut odds",
+      "finding": "A Reuters/CME-FedWatch-sourced piece (dated Dec. 1, 2026) reported markets fully pricing at least a 25bp Fed hike at the Dec. 9 meeting, tied to the week's labor data culminating in Friday's payrolls; used in Story for Fed-decision framing."
+    }
+  ]
+}
