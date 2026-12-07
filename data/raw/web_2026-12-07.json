@@ -1,0 +1,38 @@
+{
+  "searched_at_utc": "2026-12-07T11:55:00Z",
+  "queries": [
+    {
+      "q": "November 2026 jobs report nonfarm payrolls unemployment rate December 4 2026",
+      "finding": "Confirmed via Fox Business/stockanalysis.com/NBC coverage dated 2026-12-04: November payrolls fell by a net 6,000 (private +6,000, government -12,000) vs. consensus +94K/+90K; September/October were revised down a combined 78,000; unemployment fell to 4.0% from 4.1%, but on a falling labor-force participation rate (61.8%), not new hiring; average hourly earnings growth slowed to 3.0% y/y from 3.1%."
+    },
+    {
+      "q": "semiconductor stocks selloff December 4 2026 Nvidia Oracle AMD Broadcom AI chip",
+      "finding": "TechFlow and multiple outlets (TIKR, Barchart, NBC) dated 2026-12-04 tie a broad AI-stock selloff to a Thursday-evening Wall Street Journal report that OpenAI's annualized revenue has stalled near $50B, flat from September and well short of its own target. Reported single-day drops (intraday, some sources conflict on exact close %): Nvidia ~8%, AMD ~8-9%, Broadcom ~8.6%, Arm ~11%."
+    },
+    {
+      "q": "Oracle stock drop December 4 2026 cloud debt",
+      "finding": "Stockanalysis.com (citing Reuters) dated 2026-12-04: Oracle fell 9.5%, on track for its worst year since 2001 (down roughly half its value in 2026); Oracle's 5-year credit default swaps widened to a new peak and its bond yield hit a record high. Nasdaq/Motley Fool coverage ties the move directly to the OpenAI revenue-shortfall report, describing OpenAI as Oracle's anchor cloud customer on a ~$300B, five-year contract funded substantially with debt."
+    },
+    {
+      "q": "Coherent COHR stock drop December 4 2026",
+      "finding": "TIKR dated 2026-12-04: 'Coherent Sinks 7%, Astera Labs Down 7% as OpenAI Revenue Shortfall Report Hits AI Optics' -- same catalyst as the broader chip selloff, not a Coherent-specific event (its own fiscal 2027 is largely booked per the same piece)."
+    },
+    {
+      "q": "Nvidia stock December 4 2026 OpenAI revenue Jensen Huang",
+      "finding": "TIKR dated 2026-12-04: Nvidia fell about 8% on the same WSJ OpenAI-revenue report; Nvidia has guaranteed up to $105B of the leases on OpenAI's Ohio data-center campus, a direct balance-sheet linkage to the OpenAI financing story (Tier 3/Unit 7 relevance)."
+    },
+    {
+      "q": "Fortinet FTNT stock December 4 2026",
+      "finding": "No FTNT-specific news dated 2026-12-04 (last reported earnings late Oct 2026, a beat-and-raise that the stock initially sold off on in late Oct/early Nov). A German markets wire (aktiencheck.de) dated 2026-12-04 describes Friday's rotation: 'chip and data-center stocks dropped after a report about OpenAI's revenue, while security and software names such as Fortinet rose' -- no company-specific catalyst, a sector-rotation beneficiary of the same news."
+    },
+    {
+      "q": "Akamai AKAM stock December 4 2026",
+      "finding": "aktiencheck.de dated 2026-12-04: AKAM closed +7.28% to $108.82 with no company announcement that day; explicitly described as part of the same rotation into security/software names as chip/data-center stocks fell on the OpenAI report."
+    },
+    {
+      "q": "dollar index DXY rally December 4 2026 Fed rate hike / Fed December 9 2026 rate decision hike odds",
+      "finding": "Reuters coverage dated 2026-12-03 (via TradingEconomics/forex.com) has DXY at 105.03-105.10, highest since March 2025, with CME FedWatch showing >90% odds of a 25bp hike at the Dec 9 FOMC. No dated post-jobs-report (Dec 4/5) update to that probability surfaced in this search -- this system's own calendar_cache.json (ForexFactory, refreshed today) independently shows the Dec 9 Federal Funds Rate forecast at 4.25% vs. 4.00% previous, consistent with a hike still being the consensus going into the meeting even after Friday's soft print. Brief treats the post-jobs-report hike-odds number as unconfirmed and does not assert a specific probability from stale pre-report search results."
+    }
+  ],
+  "conclusion": "Clear, multiply-corroborated story for Friday 2026-12-04: a Thursday-evening WSJ report that OpenAI's revenue has stalled around $50B annualized (flat from September, well short of target) triggered a broad AI-capex-financing reassessment -- hitting hardest the names with direct OpenAI balance-sheet exposure (Oracle's debt-funded ~$300B hosting contract, CDS widening to a record; Nvidia's $105B Ohio lease guarantees) and the wider chip complex (AMD, Broadcom, Coherent and others, all -7% to -9%), while security/software names (Fortinet, Akamai) caught a same-day rotation bid with no company-specific news of their own. Separately, Friday's November jobs report (payrolls -6K, unemployment down to 4.0% on falling participation, wage growth slowing to 3.0%) resolves CL-0079. All stock-specific figures above are from web search with named-source attribution per §4C/§5 and are cross-checked against this system's own scan_movers.py pull (data/raw/movers_2026-12-04.json) before use in prose."
+}
