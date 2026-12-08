@@ -1,0 +1,30 @@
+{
+  "searched_at_utc": "2026-12-08T11:50:00Z",
+  "queries": [
+    {
+      "q": "chip stocks AI selloff December 7 2026 / stock market today December 7 2026",
+      "finding": "CNBC's live market-wrap page, Yahoo Finance ('Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla stock sinks'), Seoul Economic Daily ('Wall Street Falls on Chip Selloff; Tesla Sinks 10%'), GazeWire, tldrdailynews, and Coinpaper all dated 2026-12-07/12-08 confirm: Nvidia fell on a disclosed 10-Q filing delay and internal-control material weaknesses; Micron/AMD/Broadcom/Intel fell with it; Bernstein/analyst commentary cited memory-pricing concerns; bipartisan China-chip-export legislation was in the news; Tesla fell roughly 10% as SpaceX merger talks ended. The Philadelphia Semiconductor Index (SOX) fell ~3.96% -- consistent with this system's own SMH read."
+    },
+    {
+      "q": "Nvidia 10-Q filing delay Jensen Huang undisclosed relationships financial controls December 2026",
+      "finding": "Bloomberg Tax, hwbusters, finimize, investinglive, ibtimes (all dated around 2026-12-06/07): Nvidia CFO Colette Kress filed a notification of late filing for the 10-Q covering the quarter ended October 25, 2026 (Nvidia had filed on time with each of its prior nine reports). The Board's independent investigation, opened November 8, 2026 after media reports, covers Jensen Huang's relationship with a former Megaspeed executive and with former EVP Ajay K. Puri, and whether export-control rules were violated. Nvidia disclosed material weaknesses in internal control over financial reporting -- including that senior management failed to report relationships as required by its Code of Conduct -- but the filing does not revise the Q3 results already published November 17. Shares fell roughly 7% on the report per some outlets; this system's own pull shows NVDA -5.72% to $130.87 on 2026-12-07."
+    },
+    {
+      "q": "Tesla stock December 7 2026 10% drop reason / Tesla SpaceX merger talks suspended collapse",
+      "finding": "Motley Fool ('Here's Why Tesla Stock Crashed Today', dated 2026-12-07), Yahoo Finance, and heygotrade confirm: Tesla disclosed in an SEC filing that merger talks with SpaceX ended because the two sides could not agree on terms, including valuation; Tesla dissolved its special committee and told advisors to stop work. This reverses the 'talks progressing, no deal yet' status reported as recently as 2026-12-03/04 (Tesla chair Robyn Denholm). TSLA closed -10.36% to $368.12 per this system's own pull, matching Motley Fool's reported close. Estimates of the market-cap loss vary by outlet ($85B to $170B) and are not used in prose."
+    },
+    {
+      "q": "SanDisk SNDK / Micron MU stock December 7 2026 reason",
+      "finding": "No dated, SNDK- or MU-specific named-source reporting for the 2026-12-07 session surfaced in this search (results returned stale Nov/early-Dec items on a BNP Paribas Exane downgrade and a DOJ-subpoena-driven selloff, both from late Nov/Dec 2). Historical pattern (webull/247wallst, multiple dates) confirms SanDisk and Micron reliably move in sympathy with Nvidia-linked headlines given shared AI-memory exposure -- consistent with, but not a confirmed same-day cause of, SNDK's -11.35% and MU's -6.73% moves on the Nvidia-filing-delay day. Brief states this plainly rather than asserting a specific stated reason for SNDK/MU individually."
+    },
+    {
+      "q": "Charter Communications CHTR stock December 7 2026 / Communication Services sector",
+      "finding": "No dated, CHTR-specific reporting for 2026-12-07 surfaced. Quiver Quantitative (dated 2026-12-02) found no company-specific catalyst for an earlier CHTR gain that week and suggested short-covering/recovery-trade dynamics. No confirmed same-day catalyst for Monday; sector note states the XLC/SPY divergence as fact without asserting an unconfirmed cause."
+    },
+    {
+      "q": "hyperscaler data center debt credit spread AI capex December 2026",
+      "finding": "No December-2026-dated credit-market reporting surfaced (most recent dated material on Oracle's CDS/bond-yield record and AI-related bond/loan issuance is from July 2026). No new, dated credit-specific news for today's Tier 3 touch; this system's own HY/IG OAS print is itself still dated Friday 12-04 (Friday's session), one cycle behind Monday's news -- stated plainly rather than used to grade Monday's selloff."
+    }
+  ],
+  "conclusion": "Monday 2026-12-07's selloff had two distinct, well-sourced, idiosyncratic triggers rather than one macro story: Nvidia's own disclosed governance/filing problem (10-Q delay, material weaknesses, the Huang investigation) and Tesla's collapsed SpaceX merger talks. Both are confirmed by multiple named outlets and match this system's own pulled closes (NVDA -5.72% to $130.87; TSLA -10.36% to $368.12). The broader memory/software/infrastructure dispersion (SNDK, MU, VRT, GEV, OKTA, CRWD, DDOG, TSCO) lacks a same-day confirmed catalyst of its own; the brief treats it as sympathetic/sector spillover rather than inventing a specific cause, per §4C. HY/IG OAS's own print remains dated Friday 12-04 and cannot yet be used to grade Monday's session. All figures cross-checked against data/raw/movers_2026-12-07.json and data/state.json before use in prose."
+}
