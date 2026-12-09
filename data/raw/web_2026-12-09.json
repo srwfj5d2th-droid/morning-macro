@@ -1,0 +1,37 @@
+{
+  "searched_at_utc": "2026-12-09T11:50:00Z",
+  "queries": [
+    {
+      "q": "stock market December 8 2026 selloff Fed FOMC December 9 rate decision",
+      "finding": "Anadolu Agency's market wrap, dated 2026-12-08, led with 'US stocks close lower on Tesla-SpaceX fallout, Nvidia delay' and gave closes of Dow 50,378.31, S&P 500 7,209.54, Nasdaq 23,777.27 -- figures that do not match this system's own script-verified pull for the same date (S&P 500 7,257.08, up 0.48%) and whose implied prior-day close also doesn't reconcile internally against the separately reported 2026-12-07 AP close. This system reports only its own numbers (§4C); the press framing is attributed as a framing, not adopted (Story, below). Other results confirmed the Fed's December 9 decision is still broadly expected to be a quarter-point hike, with CME FedWatch around 90%+ odds as of late November/early December."
+    },
+    {
+      "q": "Tesla SpaceX merger talks collapse stock market December 2026",
+      "finding": "Al Jazeera, Stocktwits, and Cryptobriefing (dated 2026-12-07) confirm Tesla and SpaceX ended merger talks after their special committees could not agree on valuation; both committees were dissolved per separate SEC filings. Tesla shares fell sharply (reports range 8%-12% depending on the session/intraday window); SpaceX shares moved in the opposite direction in early trading."
+    },
+    {
+      "q": "Nvidia 10-Q filing delay December 2026 Jensen Huang investigation status",
+      "finding": "Stocktwits, Beinsure, and Unusual Whales (dated 2026-12-04/05) confirm Nvidia filed a Form 12b-25 notice on Dec. 4 for its 10-Q (quarter ended Oct. 25, 2026), disclosed material weaknesses in internal controls, and faces a board investigation (opened Nov. 8) into CEO Jensen Huang's undisclosed relationships. No dated coverage confirming the 10-Q was actually filed by the Dec. 9 retargeted deadline surfaced in this morning's search; CL-0081 (Claims ledger) remains the open test, graded 2026-12-10."
+    },
+    {
+      "q": "Charter Communications CHTR stock December 7/8 2026",
+      "finding": "Stocktwits ('CHTR Stock Posts 2nd Consecutive Day Of Gains: Retail Turns Bullish') and Aktiencheck (dated 2026-12-07) attribute Charter's multi-session rally to continued investor enthusiasm for CEO Chris Winfrey's $2 billion annualized cost-savings plan (announced ~Nov. 7) and a halving of broadband-subscriber losses in former Cox markets. No dated catalyst specific to Tuesday 2026-12-08 surfaced."
+    },
+    {
+      "q": "AppLovin APP stock December 8 2026",
+      "finding": "No dated, named-source reporting for Tuesday 2026-12-08 specifically surfaced despite multiple search attempts (general APP news, rotation/defensive-flow angles). Stated plainly in Movers per §4C rather than inferring a reason."
+    },
+    {
+      "q": "Fortinet FTNT stock price target upgrade December 2026",
+      "finding": "Unusual Whales (dated 2026-12-04) confirms Scotiabank upgraded Fortinet to Buy from Hold (target $240 from $140) and BTIG reiterated Buy (target $199) the same day. No fresh Tuesday-dated catalyst surfaced; today's move read as continued momentum off those upgrades alongside a broader cybersecurity-sector bid (Okta, Datadog also up)."
+    },
+    {
+      "q": "Albemarle ALB Otis Materials sector stock December 8 2026",
+      "finding": "No dated, named-source catalyst surfaced for Albemarle or Otis specifically for Tuesday 2026-12-08. Albemarle has moved repeatedly this year on lithium-pricing weakness (per older, undated coverage), but that link is not confirmed for today's move specifically. Stated plainly per §4C."
+    },
+    {
+      "q": "dollar index Treasury yields December 2026 Fed hike bets ahead of decision",
+      "finding": "Kitco/Zawya/Finimize coverage (dated late Nov/early Dec) describes the dollar near a 20-21 month high on Fed hawkish-hike bets ahead of the Dec. 9 decision, with the yen weak past 160. No single dated figure for DXY on 2026-12-08 surfaced from these sources; this system's own pull (104.74, z +2.25) is used in the brief per §4C."
+    }
+  ]
+}
