@@ -1,0 +1,37 @@
+{
+  "searched_at_utc": "2026-12-10T11:50:00Z",
+  "queries": [
+    {
+      "q": "FOMC December 9 2026 decision rate hike hold statement",
+      "finding": "coingabbar.com, momentslog.com, maseconomics.com, stablecoininsider.org, and financecalendar.com (all dated 2026-12-09) report the FOMC voted 12-0 to raise the federal funds target range a quarter point to 4.00-4.25%. Yahoo Finance's live blog and CBS News (via secondary coverage) confirm Chair Kevin Warsh said at the press conference that inflation \"has remained too high,\" and that projections put the median year-end 2027 rate at 4.6%, implying two further quarter-point hikes. Wells Fargo lifted its prime rate to 7.25% from 7.00%, effective 2026-12-10."
+    },
+    {
+      "q": "Nvidia 10-Q filing December 9 2026 material weakness Jensen Huang restatement",
+      "finding": "SEC EDGAR shows a Form 10-Q for the quarter ended Oct. 25, 2026, with officer certifications dated Dec. 9. filinginsights.substack.com and stockanalysis.com (dated around 2026-12-04/09) report the filing states the disclosed material weaknesses \"did not result in a misstatement\" of previously issued financial statements (no restatement), and separately that Nvidia determined on Dec. 3 that prior ICFR conclusions (management's and PwC's) should no longer be relied upon -- a determination predating this claim's Dec. 8 opening. Nvidia also disclosed it is rechecking certain Taiwan shipments of controlled products for export-rule compliance -- a new, separate item, not a financial-control weakness or restatement."
+    },
+    {
+      "q": "market movers December 9 2026 biggest gainers losers S&P 500",
+      "finding": "chartmill.com's Dec. 9 top-movers piece names Synopsys and Micron leading gains and Okta and Adobe among the day's decliners, consistent with this system's own scan. Yahoo Finance's Dec. 9 market-news piece describes a rebound into technology after two down sessions; S&P 500 close reported in the 7,257-7,258 range across sources, consistent with this system's own pull."
+    },
+    {
+      "q": "Micron stock December 9 2026 CHIPS Act buyback restriction expiring",
+      "finding": "briefs.co (\"Micron can restart big buybacks Wednesday after two-year CHIPS [Act restriction]\") and 247wallst.com (\"Cramer Asked Micron's CEO the 'December 9th' Question\") confirm Dec. 9, 2026 is the date Micron's CHIPS Act-related buyback restriction (limiting repurchases to offsetting stock-compensation dilution) lifts, per the funding agreement's two-year term; Micron's FY2026 10-K confirms the board raised repurchase authorization to $35.16bn on Oct. 8, 2026, effective under the agreement from Dec. 9. A scheduled, contractual date, not fresh news about chip demand."
+    },
+    {
+      "q": "Okta stock December 9 2026 earnings guidance",
+      "finding": "Yahoo Finance and Benzinga (via kucoin.com relay) report Okta's fiscal Q3 2027 results beat on revenue ($834m, +12% y/y) and adjusted EPS ($1.04), both above consensus, but guided fiscal Q4 adjusted EPS to 97-99 cents, below the roughly $1.03 consensus, even while raising full-year guidance. Shares fell on the weaker near-term guide despite the beat and the raise."
+    },
+    {
+      "q": "Synopsys SNPS stock jump December 9 2026 why",
+      "finding": "No dated, named-source reporting for Wednesday 2026-12-09 specifically surfaced despite multiple search attempts. The most recent confirmed Synopsys catalysts -- an Investor Day guidance raise, an OpenAI chip-design tooling deal, and Nvidia's $2bn equity stake -- all date to September/October 2026, not Dec. 9. Stated plainly in Movers per §4C rather than inferring a reason."
+    },
+    {
+      "q": "hyperscaler AI datacenter debt bond issuance news December 2026",
+      "finding": "No dated December 2026 coverage surfaced. Most recent confirmed items (BofA's raised 2026 hyperscaler-debt forecast, Amazon's bond sale, Oracle's bondholder lawsuit) date to mid-2026 or earlier. Stated plainly in Tier 3 per §4C rather than carrying older coverage forward as if it were new."
+    },
+    {
+      "q": "stock market news December 10 2026 CPI preview futures",
+      "finding": "No dated December 10, 2026 coverage surfaced ahead of this brief's 06:30 ET build time (CPI prints at 8:30am ET, after the brief). This week's calendar_cache.json (ForexFactory, refreshed Monday) is used for today's forecasts per §4E -- the brief frames the print rather than predicting it."
+    }
+  ]
+}
