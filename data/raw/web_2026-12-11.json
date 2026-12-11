@@ -1,0 +1,33 @@
+{
+  "searched_at_utc": "2026-12-11T11:50:00Z",
+  "queries": [
+    {
+      "q": "stock market selloff December 10 2026 S&P 500 Dow Nasdaq why stocks fell",
+      "finding": "Yahoo Finance, WTOP, and Longbridge (all citing AP wire coverage) report Thursday's close: Dow 49,148.59 (-1,586.58, -3.13%, its largest single-day drop since Nov. 5), S&P 500 7,046.57 (-211.50, -2.91%), Nasdaq Composite 23,334.34 (-729.04, -3.03%), Russell 2000 2,653.03 (-2.99%). AP ties the selling to November CPI confirming inflation 'remains too high' landing on top of Wednesday's hawkish Fed hike, plus renewed selling in AI-linked stocks. The VIX closed at 26.23, up from 20.73 Wednesday, per the same wire coverage."
+    },
+    {
+      "q": "November 2026 CPI report inflation rate core actual released percent",
+      "finding": "CNBC, usinflationcalculator.com, stocktitan.net, and maseconomics.com report the November CPI, released Dec. 10, 2026: headline CPI -0.1% m/m, 3.7% y/y (unchanged, in line with the Dow Jones consensus); core CPI +0.2% m/m, 2.9% y/y (up from September's 2.6%, in line with forecasts). Gasoline prices fell 8.6% m/m. Next release: Dec. 2026 CPI, due Jan. 13, 2027."
+    },
+    {
+      "q": "Ciena fiscal Q4 2026 earnings results stock December 10 2026",
+      "finding": "Investing.com's and Yahoo Finance's earnings-call transcript coverage: Ciena reported fiscal Q4 2026 (quarter ended Oct. 31, 2026) Dec. 10 -- revenue $1.80B (+33% y/y, above its own $1.75B guide midpoint), but adjusted EPS $1.89 missed the $2.08 estimate on a $128M non-cash inventory charge that hit gross margin (44.3%, still inside the 42-44% guided range). Raised FY2027 revenue guidance to $8.60B +/- $200M; announced a new $5.0B buyback authorization. Stock fell despite the beat-and-raise, on the EPS miss."
+    },
+    {
+      "q": "SanDisk SNDK stock drop December 2026 memory Bernstein",
+      "finding": "Fool.com and cryptobriefing.com report SanDisk fell 11.35% on Dec. 7, 2026 after Bernstein analyst Mark Li issued a bearish note on the memory sector (a Micron downgrade and a warning NAND/memory prices could peak in 2027, reverse in 2028); SanDisk, a pure NAND maker, has no other business to cushion the move. No dated, named-source reporting found explaining Dec. 10's further -8.55% move specifically; stated as such in the brief per §4C rather than stretching the Dec. 7 catalyst to fit."
+    },
+    {
+      "q": "life insurance stocks MetLife Prudential Principal Financial fall December 2026",
+      "finding": "No dated, named-source reporting surfaced explaining the Dec. 10 moves in Principal Financial (PFG, -8.71%), MetLife (MET, -7.56%), or Prudential (PRU, -7.28%) specifically. Weiss Ratings' most recent MetLife alerts are from October 2026 and earlier, not Dec. 10. Stated plainly in the brief that no company-specific catalyst was found for this cluster, per §4C/§5."
+    },
+    {
+      "q": "Vertiv Generac data center AI capex stock December 2026",
+      "finding": "Trefis, Tikr, and Weiss Ratings report Vertiv fell roughly 7-12% over the week of Dec. 4-8, 2026 on AI-capex-plateau sentiment (a Baird analyst's 'buyers' strike' framing) following OpenAI's revenue-growth warning; Generac's declines over the same window were attributed to the same broad AI/data-center-linked retreat rather than company-specific news. Dated to early December, not Dec. 10 specifically; not used as a same-day stated reason in the brief."
+    },
+    {
+      "q": "Jensen Huang testimony Senate Banking Committee December 2026 Nvidia",
+      "finding": "AP/Rollcall/Axios coverage (dated around Dec. 1-2, 2026) of Huang's House Foreign Affairs/Select Committee testimony notes he 'faces a public Senate Banking Committee hearing Thursday' (Dec. 10). Not used as a stated reason for any specific mover in this brief; noted only as background context for the week's AI-governance news flow."
+    }
+  ]
+}
