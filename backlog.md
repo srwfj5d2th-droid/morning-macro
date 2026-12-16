@@ -222,3 +222,22 @@ Opened 2026-10-09 (Jacob, live: "I still didn't see in the morning macro a deepe
   (Governor vs. Reserve Bank President), not from secondary-source
   summaries. Mostly matters for dissents, where "a governor" vs. "a
   regional president" changes how much the split means.
+- [ ] **Total same-day equity/DXY gap at Yahoo** (found 2026-12-16). Unlike
+  the 2026-10-15 "blank S&P/Russell cells" item (a handful of already-passed
+  dates, spx/rut empty while ndx had values) or the recurring DFII10 stall
+  (one lagging series), this run's `^GSPC`/`^IXIC`/`^RUT`/`SPY`/`RSP`/`SMH`/
+  `DX-Y.NYB` pulls all came back with an explicit null close for
+  2026-12-15 — every equity-index and DXY symbol, one specific date, while
+  Tier 1 rates/credit and even same-endpoint commodity futures (CL=F, GC=F,
+  HG=F) had real 2026-12-15 values. Confirmed via direct curl, not a
+  blocked host. Because `pull_data.py`'s `validate()` defines `row_date` as
+  the latest date with a non-empty `spx`, row_date got stuck on 2026-12-14
+  — the same row_date the prior day's brief already published — so no brief
+  ran rather than re-publishing an already-covered day or presenting a live
+  equity-data gap as "nothing moved." Logged in
+  `data/raw/pull_failure_2026-12-16.txt`. Candidate questions for monthly
+  review: should `row_date` be pinned to a Tier 1 series instead of `spx`
+  (equities aren't Tier 1 to begin with), and is there a second Yahoo
+  symbol/endpoint worth trying as a fallback for a total same-day gap like
+  this one, the way `history_context.py` already falls back for long-run
+  history. Not blocking — next run should simply retry the pull.

@@ -1,0 +1,58 @@
+No brief generated today; row_date did not advance past 2026-12-14.
+
+pull_data.py --daily ran cleanly (exit 0) and cleared Tier 1 validation --
+every rates/credit/liquidity series (UST 3m/2y/10y/30y, TIPS real yield,
+breakeven, HY/IG OAS, SOFR, Fed balance sheet, ON RRP, TGA) is within its
+allowed lag, and several (T10YIE, RRPONTSYD, treasury.gov's par curve) have
+already posted a genuine 2026-12-15 observation. So this is not the §4
+Tier-1-missing fail-closed path the script itself checks for.
+
+The actual problem: Yahoo has no 2026-12-15 close for any equity-index or
+DXY symbol this system reads -- ^GSPC, ^IXIC, ^RUT, SPY, RSP, SMH, and
+DX-Y.NYB all return an explicit null close for 2026-12-15 (confirmed via
+direct curl against query1.finance.yahoo.com, not a blocked host -- the same
+request returns real 2026-12-14 and earlier closes, and commodity futures
+(CL=F, GC=F, HG=F) on the same endpoint *do* have real 2026-12-15 values).
+This is a clean, total gap across every equity/DXY symbol for one calendar
+date, not an isolated stale series -- closer to the 2026-10-15 "blank
+S&P/Russell cells" backlog item than to a single-series lag like DFII10's.
+
+Because pull_data.py's row_date is defined as the latest date with a
+non-empty spx value (see validate() in scripts/pull_data.py), and spx has
+no 2026-12-15 value, row_date fell back to 2026-12-14 -- identical to the
+row_date the 2026-12-15 brief already published and fully analyzed. Running
+today's full pipeline on an unchanged row_date would either (a) re-publish
+yesterday's already-covered market day as if it were new, which the system
+is built never to do, or (b) write a recap strip, movers scan, and chart of
+the day with no new equity data at all, which would misrepresent a live
+equity-market gap as "nothing moved." Per CLAUDE.md §4 ("a brief built on
+guessed numbers is worse than no brief") and ROUTINE.md's row_date-unchanged
+rule, committing this notice instead of a brief.
+
+Two open claims-ledger items depend directly on the missing DXY print and
+cannot be reconciled today, independent of this decision:
+  - CL-0086 (opened 2026-12-10, deadline 2026-12-15): needs DXY's 3rd
+    post-spike session close to decide confirm/refute. Known sessions
+    (12-11: 105.51, 12-14: 105.92) split either side of the 105.67 confirm
+    line with the deciding 12-15 close still missing.
+  - CL-0089 (opened 2026-12-15, deadline 2026-12-16 -- today): its test
+    needs today's DXY close compared to 105.92, which doesn't exist yet.
+Both roll forward untouched; no claims-ledger reconciliation performed
+today, per CLAUDE.md §4B/§4 precedent (e.g. the 2026-11-30 DFII10 notice).
+
+Committed alongside this notice: macro_series.csv's routine append-only
+update from this run -- the 2026-12-14 row's late-publishing cells
+(tips_10y_real, bkeven_10y, hy_oas, ig_oas, sofr) filled in (a fill, never
+an overwrite), and a new 2026-12-15 row added with the UST curve, DXY-
+adjacent commodities (WTI/gold/copper), and ON RRP that did clear --
+equities, DXY, tips/breakeven/OAS/SOFR/fed_bs/tga on that row remain blank
+pending either their normal publication lag or Yahoo's gap, and will fill
+on a later run per the "fill, never overwrite" rule.
+
+Logged as a new backlog item (distinct from the existing DFII10-stall and
+blank-S&P/Russell-cells items) since this is a same-day total gap across
+every equity/DXY symbol, not a single lagging series or a handful of
+already-passed dates.
+
+Next run should retry the pull; if Yahoo has backfilled 2026-12-15 by then,
+the brief resumes normally.
