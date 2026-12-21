@@ -241,3 +241,23 @@ Opened 2026-10-09 (Jacob, live: "I still didn't see in the morning macro a deepe
   symbol/endpoint worth trying as a fallback for a total same-day gap like
   this one, the way `history_context.py` already falls back for long-run
   history. Not blocking — next run should simply retry the pull.
+- [ ] **FRED outright blocked this run** (found 2026-12-21). Not the
+  previously-logged UA quirks (spoofed-UA HTTP/2 INTERNAL_ERROR, urllib
+  stalls, recurring DFII10 lag) — every FRED request using the script's own
+  documented working shape (bare default curl UA, no extra headers) got a
+  real HTTP 403 "Access Denied" from Akamai, confirmed with 7 direct curl
+  attempts over ~2 minutes, not an agent-proxy policy denial. Took out
+  tips_10y_real, bkeven_10y, hy_oas, ig_oas, and the fed_bs/on_rrp/tga
+  carry-forward refresh — Tier 1 series with no substitute source anywhere
+  in §14. Separately, `pull_all()`'s FRED_SERIES loop has no per-series
+  try/except (unlike the treasury.gov call just above it), so the first
+  FRED failure raises an unhandled exception that aborts the whole function
+  before anything — including treasury.gov's already-fetched tenors and the
+  NY Fed SOFR fallback, both of which were reachable this run — gets
+  written to disk. Two questions for monthly review: (1) if FRED stays
+  blocky, is there a legitimate non-Akamai-triggering way to reach it, or a
+  fallback source for HY/IG OAS specifically; (2) should the FRED loop get
+  per-series try/except + partial-write so one blocked series doesn't
+  discard otherwise-good data from other sources in the same run. Logged in
+  `data/raw/pull_failure_2026-12-21.txt`. Not blocking today — next run
+  should simply retry.

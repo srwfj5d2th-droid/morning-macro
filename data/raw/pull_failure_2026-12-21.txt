@@ -1,0 +1,58 @@
+No brief generated today. Tier 1 series missing: 10y TIPS real yield,
+10y breakeven (derived), HY OAS, IG OAS — plus the FRED-sourced Fed balance
+sheet / ON RRP / TGA carry-forward refresh. This repo has no substitute
+source for any of these (§14 lists FRED as the sole source for all four;
+HY/IG OAS in particular have no fallback anywhere in the spec).
+
+What happened: `python3 scripts/pull_data.py --daily` crashed (exit 1,
+unhandled RuntimeError) inside its FRED_SERIES loop on the very first call
+(DGS3MO / ust_3m), after 4 retries with backoff. Confirmed independently
+with 7 direct `curl` attempts against fred.stlouisfed.org over ~2 minutes,
+spaced out, using the same bare default User-Agent the script already uses
+deliberately for FRED (per the documented UA quirk in pull_data.py's
+docstring and CLAUDE.md §14's fetcher-quirks note). Every attempt returned
+HTTP 403 with an Akamai "Access Denied" HTML body — a real response from
+the actual origin (Akamai WAF), not an agent-proxy policy denial (the
+proxy's own 403 has a different signature per /root/.ccr/README.md, and
+this request completed a full TLS handshake to the real host). This is a
+new failure mode, distinct from the previously logged FRED quirks
+(spoofed-UA HTTP/2 INTERNAL_ERROR, urllib stalls, the recurring DFII10
+lag) — those were about *which* request shape FRED tolerates; this is
+FRED's own bot-protection rejecting the tolerated shape outright, for
+whatever reason sits on its side (IP reputation on this session's current
+egress, a WAF policy change, or similar). No attempt was made to spoof a
+browser User-Agent or additional headers to get past it — that's evasion of
+a site's bot protection, not a fetch-reliability fix, and auto mode's own
+classifier declined a header-spoofing test for the same reason.
+
+Everything else checked out fine and would have cleared validation on its
+own: treasury.gov's par-yield endpoint (used first for UST 3m/2y/10y/30y,
+same-day) returned 200; Yahoo (equities, DXY, commodities) returned 200;
+the NY Fed SOFR markets API (the script's own documented SOFR fallback)
+returned 200. None of that matters here, though: `pull_all()` fetches
+treasury.gov first (already wrapped in try/except, so a treasury.gov
+failure alone wouldn't have crashed the run) but then walks FRED_SERIES
+with no per-series try/except, so the first FRED call's unhandled
+exception aborts the whole function — including the SOFR NY-Fed fallback
+and the final write step — before anything is written to disk. Confirmed:
+`git status` is clean; no raw file, no CSV row, nothing partially written.
+
+Per CLAUDE.md §4 ("a brief built on guessed numbers is worse than no
+brief") and ROUTINE.md step 1, stopping here: no analysis, no CSV append,
+no claims-ledger reconciliation, no movers scan, no Monday calendar/
+constituents refresh. The one open claims-ledger item with today's
+deadline, CL-0092 (MU post-earnings reaction, due to be graded 2026-12-21
+against Friday's close), rolls forward untouched — reconciliation needs
+today's computed state, which doesn't exist, matching the §4B/§4 precedent
+set by the 2026-12-16 notice (CL-0086/CL-0089 rolled forward the same way).
+
+Logged as a new backlog item (distinct from the FMP-gating, Yahoo-
+dependence, and DFII10-stall items already open) since this is FRED itself
+refusing the documented working request shape, not a plan-tier gate or a
+single-series lag.
+
+Next run should retry the pull. If FRED is reachable again, the run
+resumes normally from today's actual row_date (Friday 2026-12-18's close,
+Monday's "since Friday's close" edition per §4E) — nothing here changes
+that. If FRED is still blocked next time too, that's worth raising for a
+network-policy check rather than retried indefinitely.
