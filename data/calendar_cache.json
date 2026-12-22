@@ -1,223 +1,118 @@
 {
- "refreshed_at_utc": "2026-12-14T11:39:45.555569Z",
+ "refreshed_at_utc": "2026-12-22T11:42:45.183084Z",
  "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
  "events": [
   {
-   "date": "2026-12-14T08:30:00-05:00",
-   "title": "FOMC Member Musalem Speaks",
-   "impact": "Low",
-   "forecast": null,
-   "previous": null
-  },
-  {
-   "date": "2026-12-15T07:00:00-05:00",
-   "title": "FOMC Member Bowman Speaks",
-   "impact": "Low",
-   "forecast": null,
-   "previous": null
-  },
-  {
-   "date": "2026-12-15T08:15:00-05:00",
+   "date": "2026-12-22T08:15:00-05:00",
    "title": "ADP Weekly Employment Change",
    "impact": "Low",
    "forecast": null,
-   "previous": "9.0K"
+   "previous": "1.3K"
   },
   {
-   "date": "2026-12-15T08:30:00-05:00",
-   "title": "Core PPI m/m",
-   "impact": "High",
-   "forecast": "0.2%",
-   "previous": "0.3%"
+   "date": "2026-12-22T10:00:00-05:00",
+   "title": "CB Consumer Confidence",
+   "impact": "Medium",
+   "forecast": "101.6",
+   "previous": "103.3"
   },
   {
-   "date": "2026-12-15T08:30:00-05:00",
-   "title": "PPI m/m",
-   "impact": "High",
-   "forecast": "-0.2%",
-   "previous": "0.3%"
-  },
-  {
-   "date": "2026-12-15T08:30:00-05:00",
-   "title": "Empire State Manufacturing Index",
+   "date": "2026-12-22T10:00:00-05:00",
+   "title": "Richmond Manufacturing Index",
    "impact": "Low",
-   "forecast": "10.3",
-   "previous": "7.8"
+   "forecast": "4",
+   "previous": "3"
   },
   {
-   "date": "2026-12-15T10:00:00-05:00",
-   "title": "FOMC Member Bowman Speaks",
-   "impact": "Low",
-   "forecast": null,
-   "previous": null
-  },
-  {
-   "date": "2026-12-15T13:15:00-05:00",
-   "title": "FOMC Member Williams Speaks",
-   "impact": "Low",
-   "forecast": null,
-   "previous": null
-  },
-  {
-   "date": "2026-12-15T16:00:00-05:00",
-   "title": "TIC Long-Term Purchases",
-   "impact": "Low",
-   "forecast": null,
-   "previous": "155.3B"
-  },
-  {
-   "date": "2026-12-15T16:30:00-05:00",
+   "date": "2026-12-22T16:30:00-05:00",
    "title": "API Weekly Statistical Bulletin",
    "impact": "Low",
    "forecast": null,
    "previous": null
   },
   {
-   "date": "2026-12-16T08:30:00-05:00",
-   "title": "Core Retail Sales m/m",
+   "date": "2026-12-23T08:30:00-05:00",
+   "title": "Core PCE Price Index m/m",
    "impact": "High",
-   "forecast": "-0.1%",
-   "previous": "0.6%"
+   "forecast": "0.2%",
+   "previous": "0.3%"
   },
   {
-   "date": "2026-12-16T08:30:00-05:00",
-   "title": "Retail Sales m/m",
+   "date": "2026-12-23T08:30:00-05:00",
+   "title": "Final GDP q/q",
    "impact": "High",
-   "forecast": "0.0%",
-   "previous": "0.2%"
+   "forecast": "4.3%",
+   "previous": "4.3%"
   },
   {
-   "date": "2026-12-16T09:00:00-05:00",
-   "title": "FOMC Member Bowman Speaks",
-   "impact": "Low",
-   "forecast": null,
-   "previous": null
+   "date": "2026-12-23T08:30:00-05:00",
+   "title": "Final GDP Price Index q/q",
+   "impact": "Medium",
+   "forecast": "1.9%",
+   "previous": "1.9%"
   },
   {
-   "date": "2026-12-16T09:15:00-05:00",
-   "title": "Capacity Utilization Rate",
+   "date": "2026-12-23T08:30:00-05:00",
+   "title": "Core Durable Goods Orders m/m",
    "impact": "Low",
-   "forecast": "76.8%",
-   "previous": "76.4%"
-  },
-  {
-   "date": "2026-12-16T09:15:00-05:00",
-   "title": "Industrial Production m/m",
-   "impact": "Low",
-   "forecast": "0.1%",
-   "previous": "-0.4%"
-  },
-  {
-   "date": "2026-12-16T09:45:00-05:00",
-   "title": "Flash Manufacturing PMI",
-   "impact": "Low",
-   "forecast": "54.0",
-   "previous": "54.5"
-  },
-  {
-   "date": "2026-12-16T09:45:00-05:00",
-   "title": "Flash Services PMI",
-   "impact": "Low",
-   "forecast": "54.4",
-   "previous": "54.7"
-  },
-  {
-   "date": "2026-12-16T10:00:00-05:00",
-   "title": "Business Inventories m/m",
-   "impact": "Low",
-   "forecast": "0.6%",
+   "forecast": "0.4%",
    "previous": "0.5%"
   },
   {
-   "date": "2026-12-16T10:00:00-05:00",
-   "title": "NAHB Housing Market Index",
+   "date": "2026-12-23T08:30:00-05:00",
+   "title": "Durable Goods Orders m/m",
    "impact": "Low",
-   "forecast": "25",
-   "previous": "25"
+   "forecast": "-0.5%",
+   "previous": "0.2%"
   },
   {
-   "date": "2026-12-16T10:30:00-05:00",
+   "date": "2026-12-23T08:30:00-05:00",
+   "title": "Personal Income m/m",
+   "impact": "Low",
+   "forecast": "0.3%",
+   "previous": "0.7%"
+  },
+  {
+   "date": "2026-12-23T08:30:00-05:00",
+   "title": "Personal Spending m/m",
+   "impact": "Low",
+   "forecast": "0.3%",
+   "previous": "0.3%"
+  },
+  {
+   "date": "2026-12-23T10:00:00-05:00",
+   "title": "New Home Sales",
+   "impact": "Low",
+   "forecast": "655K",
+   "previous": "701K"
+  },
+  {
+   "date": "2026-12-23T10:30:00-05:00",
    "title": "Crude Oil Inventories",
    "impact": "Low",
    "forecast": null,
-   "previous": "2.4M"
+   "previous": "-2.1M"
   },
   {
-   "date": "2026-12-17T08:30:00-05:00",
-   "title": "Philly Fed Manufacturing Index",
-   "impact": "Medium",
-   "forecast": "11.8",
-   "previous": "6.3"
-  },
-  {
-   "date": "2026-12-17T08:30:00-05:00",
-   "title": "Building Permits",
-   "impact": "Low",
-   "forecast": "1.31M",
-   "previous": "1.30M"
-  },
-  {
-   "date": "2026-12-17T08:30:00-05:00",
-   "title": "Housing Starts",
-   "impact": "Low",
-   "forecast": "1.26M",
-   "previous": "1.31M"
-  },
-  {
-   "date": "2026-12-17T08:30:00-05:00",
-   "title": "Import Prices m/m",
-   "impact": "Low",
-   "forecast": "-0.4%",
-   "previous": "1.1%"
-  },
-  {
-   "date": "2026-12-17T08:30:00-05:00",
-   "title": "Unemployment Claims",
-   "impact": "Low",
-   "forecast": "195K",
-   "previous": "193K"
-  },
-  {
-   "date": "2026-12-17T10:00:00-05:00",
-   "title": "Pending Home Sales m/m",
-   "impact": "Low",
-   "forecast": "1.0%",
-   "previous": "-4.7%"
-  },
-  {
-   "date": "2026-12-17T10:30:00-05:00",
+   "date": "2026-12-23T12:00:00-05:00",
    "title": "Natural Gas Storage",
    "impact": "Low",
    "forecast": null,
-   "previous": "-23B"
+   "previous": "-55B"
   },
   {
-   "date": "2026-12-18T08:30:00-05:00",
-   "title": "Current Account",
+   "date": "2026-12-24T08:30:00-05:00",
+   "title": "Unemployment Claims",
    "impact": "Low",
-   "forecast": "-324B",
-   "previous": "-246B"
+   "forecast": "190K",
+   "previous": "181K"
   },
   {
-   "date": "2026-12-18T10:00:00-05:00",
-   "title": "Revised UoM Consumer Sentiment",
-   "impact": "Medium",
-   "forecast": "55.8",
-   "previous": "55.7"
-  },
-  {
-   "date": "2026-12-18T10:00:00-05:00",
-   "title": "Revised UoM Inflation Expectations",
-   "impact": "Medium",
+   "date": "2026-12-25T08:00:00-05:00",
+   "title": "Bank Holiday",
+   "impact": "Holiday",
    "forecast": null,
-   "previous": "3.5%"
-  },
-  {
-   "date": "2026-12-18T10:00:00-05:00",
-   "title": "CB Leading Index m/m",
-   "impact": "Low",
-   "forecast": "-0.1%",
-   "previous": "-0.3%"
+   "previous": null
   }
  ]
 }

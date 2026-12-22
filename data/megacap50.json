@@ -1,208 +1,208 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-22",
  "refresh": "quarterly",
  "source": "https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spy.xlsx",
  "rule": "top-50 S&P 500 constituents by index weight (float-adjusted market cap), share classes deduped",
  "constituents": [
   {
    "symbol": "AAPL",
-   "index_weight_pct": 8.0912
-  },
-  {
-   "symbol": "MSFT",
-   "index_weight_pct": 5.347733
+   "index_weight_pct": 7.850285
   },
   {
    "symbol": "NVDA",
-   "index_weight_pct": 5.05308
+   "index_weight_pct": 5.383984
+  },
+  {
+   "symbol": "MSFT",
+   "index_weight_pct": 5.38104
   },
   {
    "symbol": "AMZN",
-   "index_weight_pct": 4.055621
+   "index_weight_pct": 4.190444
   },
   {
    "symbol": "AVGO",
-   "index_weight_pct": 2.732716
+   "index_weight_pct": 3.01434
   },
   {
    "symbol": "GOOGL",
-   "index_weight_pct": 2.583125
+   "index_weight_pct": 2.69847
   },
   {
    "symbol": "META",
-   "index_weight_pct": 2.479291
-  },
-  {
-   "symbol": "LLY",
-   "index_weight_pct": 1.801412
-  },
-  {
-   "symbol": "BRK-B",
-   "index_weight_pct": 1.710002
+   "index_weight_pct": 2.527088
   },
   {
    "symbol": "TSLA",
-   "index_weight_pct": 1.611379
+   "index_weight_pct": 1.74462
+  },
+  {
+   "symbol": "BRK-B",
+   "index_weight_pct": 1.686657
+  },
+  {
+   "symbol": "LLY",
+   "index_weight_pct": 1.660177
   },
   {
    "symbol": "MU",
-   "index_weight_pct": 1.399517
-  },
-  {
-   "symbol": "JPM",
-   "index_weight_pct": 1.318422
-  },
-  {
-   "symbol": "V",
-   "index_weight_pct": 1.198168
+   "index_weight_pct": 1.429664
   },
   {
    "symbol": "AMD",
-   "index_weight_pct": 1.123423
+   "index_weight_pct": 1.308051
+  },
+  {
+   "symbol": "JPM",
+   "index_weight_pct": 1.283232
+  },
+  {
+   "symbol": "V",
+   "index_weight_pct": 1.178595
   },
   {
    "symbol": "XOM",
-   "index_weight_pct": 1.027028
+   "index_weight_pct": 1.004471
   },
   {
    "symbol": "JNJ",
-   "index_weight_pct": 1.0198
+   "index_weight_pct": 0.967419
   },
   {
    "symbol": "WMT",
-   "index_weight_pct": 0.905911
+   "index_weight_pct": 0.853744
   },
   {
    "symbol": "MA",
-   "index_weight_pct": 0.875422
-  },
-  {
-   "symbol": "ABBV",
-   "index_weight_pct": 0.841157
-  },
-  {
-   "symbol": "COST",
-   "index_weight_pct": 0.761928
+   "index_weight_pct": 0.837006
   },
   {
    "symbol": "CSCO",
-   "index_weight_pct": 0.759059
+   "index_weight_pct": 0.817719
+  },
+  {
+   "symbol": "ABBV",
+   "index_weight_pct": 0.802193
   },
   {
    "symbol": "PLTR",
-   "index_weight_pct": 0.677669
+   "index_weight_pct": 0.754332
   },
   {
-   "symbol": "PG",
-   "index_weight_pct": 0.65886
-  },
-  {
-   "symbol": "CVX",
-   "index_weight_pct": 0.642307
-  },
-  {
-   "symbol": "KO",
-   "index_weight_pct": 0.597314
-  },
-  {
-   "symbol": "GE",
-   "index_weight_pct": 0.588287
+   "symbol": "COST",
+   "index_weight_pct": 0.721297
   },
   {
    "symbol": "PANW",
-   "index_weight_pct": 0.58703
+   "index_weight_pct": 0.637897
   },
   {
-   "symbol": "HD",
-   "index_weight_pct": 0.564751
+   "symbol": "CVX",
+   "index_weight_pct": 0.634193
+  },
+  {
+   "symbol": "PG",
+   "index_weight_pct": 0.63355
+  },
+  {
+   "symbol": "GE",
+   "index_weight_pct": 0.569979
+  },
+  {
+   "symbol": "KO",
+   "index_weight_pct": 0.567476
   },
   {
    "symbol": "MRK",
-   "index_weight_pct": 0.562369
+   "index_weight_pct": 0.529875
+  },
+  {
+   "symbol": "HD",
+   "index_weight_pct": 0.516193
   },
   {
    "symbol": "UNH",
-   "index_weight_pct": 0.502335
+   "index_weight_pct": 0.493548
   },
   {
    "symbol": "BAC",
-   "index_weight_pct": 0.482804
-  },
-  {
-   "symbol": "PM",
-   "index_weight_pct": 0.458109
-  },
-  {
-   "symbol": "RTX",
-   "index_weight_pct": 0.454884
+   "index_weight_pct": 0.475371
   },
   {
    "symbol": "INTC",
-   "index_weight_pct": 0.444523
+   "index_weight_pct": 0.467162
   },
   {
-   "symbol": "IBM",
-   "index_weight_pct": 0.424879
+   "symbol": "PM",
+   "index_weight_pct": 0.444805
   },
   {
-   "symbol": "NFLX",
-   "index_weight_pct": 0.421832
-  },
-  {
-   "symbol": "AMGN",
-   "index_weight_pct": 0.418365
+   "symbol": "RTX",
+   "index_weight_pct": 0.437817
   },
   {
    "symbol": "TXN",
-   "index_weight_pct": 0.412669
+   "index_weight_pct": 0.431419
   },
   {
    "symbol": "TMO",
-   "index_weight_pct": 0.40629
-  },
-  {
-   "symbol": "AMAT",
-   "index_weight_pct": 0.402728
+   "index_weight_pct": 0.422275
   },
   {
    "symbol": "CAT",
-   "index_weight_pct": 0.398786
+   "index_weight_pct": 0.420224
+  },
+  {
+   "symbol": "IBM",
+   "index_weight_pct": 0.42013
   },
   {
    "symbol": "CRWD",
-   "index_weight_pct": 0.3857
+   "index_weight_pct": 0.415109
   },
   {
-   "symbol": "LIN",
-   "index_weight_pct": 0.380891
+   "symbol": "NFLX",
+   "index_weight_pct": 0.409065
   },
   {
-   "symbol": "GS",
-   "index_weight_pct": 0.377997
+   "symbol": "AMGN",
+   "index_weight_pct": 0.401616
   },
   {
-   "symbol": "WFC",
-   "index_weight_pct": 0.37443
+   "symbol": "AMAT",
+   "index_weight_pct": 0.398272
+  },
+  {
+   "symbol": "ANET",
+   "index_weight_pct": 0.382057
   },
   {
    "symbol": "LRCX",
-   "index_weight_pct": 0.373103
+   "index_weight_pct": 0.37711
+  },
+  {
+   "symbol": "ORCL",
+   "index_weight_pct": 0.375332
+  },
+  {
+   "symbol": "GS",
+   "index_weight_pct": 0.373914
+  },
+  {
+   "symbol": "WFC",
+   "index_weight_pct": 0.371015
+  },
+  {
+   "symbol": "LIN",
+   "index_weight_pct": 0.362908
   },
   {
    "symbol": "DIS",
-   "index_weight_pct": 0.372171
+   "index_weight_pct": 0.356548
   },
   {
-   "symbol": "GILD",
-   "index_weight_pct": 0.337503
-  },
-  {
-   "symbol": "MCD",
-   "index_weight_pct": 0.328632
-  },
-  {
-   "symbol": "VZ",
-   "index_weight_pct": 0.325895
+   "symbol": "GEV",
+   "index_weight_pct": 0.343712
   }
  ]
 }

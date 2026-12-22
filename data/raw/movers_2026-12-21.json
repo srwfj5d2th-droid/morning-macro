@@ -1,0 +1,179 @@
+{
+ "row_date": "2026-12-21",
+ "scanned_at_utc": "2026-12-22T11:42:00.193357Z",
+ "universe": {
+  "sp500": 503,
+  "sp500_covered": 503,
+  "megacap": 50,
+  "megacap_covered": 50,
+  "missing": []
+ },
+ "thresholds": {
+  "sp500_pct": 4.0,
+  "megacap_pct": 2.5,
+  "sector_divergence_pp": 1.5
+ },
+ "name_candidates": [
+  {
+   "symbol": "CSGP",
+   "pct_1d": 8.766,
+   "close": 33.13,
+   "prev_close": 30.46,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "GM",
+   "pct_1d": 7.438,
+   "close": 91.43,
+   "prev_close": 85.1,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "HAS",
+   "pct_1d": -6.496,
+   "close": 105.07,
+   "prev_close": 112.37,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "VST",
+   "pct_1d": 6.464,
+   "close": 148.9,
+   "prev_close": 139.86,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "TWLO",
+   "pct_1d": 5.577,
+   "close": 178.33,
+   "prev_close": 168.91,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "F",
+   "pct_1d": 5.396,
+   "close": 12.5,
+   "prev_close": 11.86,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "RDDT",
+   "pct_1d": 5.193,
+   "close": 113.44,
+   "prev_close": 107.84,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "CHTR",
+   "pct_1d": -4.888,
+   "close": 174.92,
+   "prev_close": 183.91,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "FOXA",
+   "pct_1d": 4.882,
+   "close": 71.76,
+   "prev_close": 68.42,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "FOX",
+   "pct_1d": 4.873,
+   "close": 64.13,
+   "prev_close": 61.15,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "TGT",
+   "pct_1d": -4.58,
+   "close": 159.19,
+   "prev_close": 166.83,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "CLX",
+   "pct_1d": -4.324,
+   "close": 104.45,
+   "prev_close": 109.17,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "BBY",
+   "pct_1d": -4.212,
+   "close": 91.88,
+   "prev_close": 95.92,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "HPQ",
+   "pct_1d": 4.154,
+   "close": 31.09,
+   "prev_close": 29.85,
+   "close_date": "2026-12-21",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "AMAT",
+   "pct_1d": -3.202,
+   "close": 317.75,
+   "prev_close": 328.26,
+   "close_date": "2026-12-21",
+   "screen": "megacap_2.5pct"
+  },
+  {
+   "symbol": "LRCX",
+   "pct_1d": -3.068,
+   "close": 191.13,
+   "prev_close": 197.18,
+   "close_date": "2026-12-21",
+   "screen": "megacap_2.5pct"
+  },
+  {
+   "symbol": "GE",
+   "pct_1d": 2.881,
+   "close": 349.22,
+   "prev_close": 339.44,
+   "close_date": "2026-12-21",
+   "screen": "megacap_2.5pct"
+  },
+  {
+   "symbol": "GOOGL",
+   "pct_1d": 2.715,
+   "close": 290.16,
+   "prev_close": 282.49,
+   "close_date": "2026-12-21",
+   "screen": "megacap_2.5pct"
+  },
+  {
+   "symbol": "NFLX",
+   "pct_1d": 2.503,
+   "close": 63.07,
+   "prev_close": 61.53,
+   "close_date": "2026-12-21",
+   "screen": "megacap_2.5pct"
+  }
+ ],
+ "sector_candidates": [
+  {
+   "etf": "XLP",
+   "sector": "Consumer Staples",
+   "pct_1d": -2.109,
+   "spy_pct_1d": 0.562,
+   "divergence_pp": -2.671
+  }
+ ]
+}
