@@ -1,31 +1,31 @@
 {
-  "computed_at_utc": "2026-12-22T11:33:30.878682Z",
-  "row_date": "2026-12-21",
-  "trading_rows": 263,
+  "computed_at_utc": "2026-12-24T11:33:49.956238Z",
+  "row_date": "2026-12-23",
+  "trading_rows": 265,
   "seasoned": true,
   "series": {
     "ust_3m": {
-      "last": 4.45,
-      "last_date": "2026-12-21",
-      "n_obs": 265,
-      "d1": 0.03,
-      "d5": 0.06,
+      "last": 4.46,
+      "last_date": "2026-12-23",
+      "n_obs": 267,
+      "d1": 0.01,
+      "d5": 0.07,
       "trend20": "up",
-      "z120": 1.739,
+      "z120": 1.717,
       "z_thin": false,
       "flag": true,
       "unit": "pct",
-      "ytd_abs": 0.78,
-      "ytd_pct": 21.253
+      "ytd_abs": 0.79,
+      "ytd_pct": 21.526
     },
     "ust_2y": {
       "last": 4.86,
-      "last_date": "2026-12-21",
-      "n_obs": 265,
-      "d1": 0.05,
-      "d5": 0.14,
+      "last_date": "2026-12-23",
+      "n_obs": 267,
+      "d1": 0.01,
+      "d5": 0.15,
       "trend20": "up",
-      "z120": 1.265,
+      "z120": 1.228,
       "z_thin": false,
       "flag": false,
       "unit": "pct",
@@ -33,83 +33,83 @@
       "ytd_pct": 40.058
     },
     "ust_10y": {
-      "last": 5.02,
-      "last_date": "2026-12-21",
-      "n_obs": 265,
-      "d1": 0.04,
-      "d5": 0.16,
+      "last": 5.03,
+      "last_date": "2026-12-23",
+      "n_obs": 267,
+      "d1": 0.01,
+      "d5": 0.13,
       "trend20": "up",
-      "z120": 0.651,
+      "z120": 0.673,
       "z_thin": false,
       "flag": false,
       "unit": "pct",
-      "ytd_abs": 0.84,
-      "ytd_pct": 20.096
+      "ytd_abs": 0.85,
+      "ytd_pct": 20.335
     },
     "ust_30y": {
-      "last": 5.41,
-      "last_date": "2026-12-21",
-      "n_obs": 265,
-      "d1": 0.04,
-      "d5": 0.17,
+      "last": 5.42,
+      "last_date": "2026-12-23",
+      "n_obs": 267,
+      "d1": 0.01,
+      "d5": 0.12,
       "trend20": "up",
-      "z120": 0.716,
+      "z120": 0.764,
       "z_thin": false,
       "flag": false,
       "unit": "pct",
-      "ytd_abs": 0.57,
-      "ytd_pct": 11.777
+      "ytd_abs": 0.58,
+      "ytd_pct": 11.983
     },
     "tips_10y_real": {
-      "last": 2.84,
-      "last_date": "2026-12-18",
-      "n_obs": 264,
-      "d1": -0.02,
-      "d5": 0.05,
-      "trend20": "down",
-      "z120": 1.065,
+      "last": 2.86,
+      "last_date": "2026-12-22",
+      "n_obs": 266,
+      "d1": -0.01,
+      "d5": 0.09,
+      "trend20": "up",
+      "z120": 1.128,
       "z_thin": false,
       "flag": false,
       "unit": "pct",
-      "ytd_abs": 0.91,
-      "ytd_pct": 47.15
+      "ytd_abs": 0.93,
+      "ytd_pct": 48.187
     },
     "bkeven_10y": {
-      "last": 2.14,
-      "last_date": "2026-12-18",
-      "n_obs": 264,
+      "last": 2.16,
+      "last_date": "2026-12-22",
+      "n_obs": 266,
       "d1": 0.01,
-      "d5": 0.05,
-      "trend20": "down",
-      "z120": -1.556,
+      "d5": 0.09,
+      "trend20": "up",
+      "z120": -1.281,
       "z_thin": false,
-      "flag": true,
+      "flag": false,
       "unit": "pct",
-      "ytd_abs": -0.11,
-      "ytd_pct": -4.889
+      "ytd_abs": -0.09,
+      "ytd_pct": -4.0
     },
     "hy_oas": {
-      "last": 3.65,
-      "last_date": "2026-12-18",
-      "n_obs": 276,
-      "d1": -0.06,
-      "d5": -0.15,
+      "last": 3.58,
+      "last_date": "2026-12-22",
+      "n_obs": 278,
+      "d1": 0.01,
+      "d5": -0.33,
       "trend20": "down",
-      "z120": 1.53,
+      "z120": 1.299,
       "z_thin": false,
-      "flag": true,
+      "flag": false,
       "unit": "pct",
-      "ytd_abs": 0.84,
-      "ytd_pct": 29.893
+      "ytd_abs": 0.77,
+      "ytd_pct": 27.402
     },
     "ig_oas": {
       "last": 0.97,
-      "last_date": "2026-12-18",
-      "n_obs": 276,
-      "d1": -0.02,
-      "d5": -0.02,
+      "last_date": "2026-12-22",
+      "n_obs": 278,
+      "d1": 0.01,
+      "d5": -0.06,
       "trend20": "down",
-      "z120": 1.635,
+      "z120": 1.58,
       "z_thin": false,
       "flag": true,
       "unit": "pct",
@@ -117,32 +117,32 @@
       "ytd_pct": 22.785
     },
     "dxy": {
-      "last": 106.160004,
-      "last_date": "2026-12-21",
-      "n_obs": 265,
-      "d1": -0.129997,
-      "d5": 0.240006,
+      "last": 106.370003,
+      "last_date": "2026-12-23",
+      "n_obs": 267,
+      "d1": 0.260002,
+      "d5": -0.25,
       "trend20": "up",
-      "z120": 2.347,
+      "z120": 2.312,
       "z_thin": false,
       "flag": true,
       "unit": "level",
-      "ytd_abs": 7.880005,
-      "ytd_pct": 8.018
+      "ytd_abs": 8.090004,
+      "ytd_pct": 8.232
     },
     "sofr": {
-      "last": 4.18,
-      "last_date": "2026-12-18",
-      "n_obs": 263,
-      "d1": 0.01,
-      "d5": 0.05,
+      "last": 4.17,
+      "last_date": "2026-12-22",
+      "n_obs": 265,
+      "d1": 0.0,
+      "d5": -0.03,
       "trend20": "up",
-      "z120": 2.38,
+      "z120": 2.186,
       "z_thin": false,
       "flag": true,
       "unit": "pct",
-      "ytd_abs": 0.31,
-      "ytd_pct": 8.01
+      "ytd_abs": 0.3,
+      "ytd_pct": 7.752
     },
     "fed_bs": {
       "last": 6749679.0,
@@ -159,18 +159,18 @@
       "ytd_pct": 1.642
     },
     "on_rrp": {
-      "last": 0.296,
-      "last_date": "2026-12-21",
-      "n_obs": 264,
-      "d1": -0.172,
-      "d5": -0.033,
+      "last": 1.415,
+      "last_date": "2026-12-23",
+      "n_obs": 266,
+      "d1": 1.153,
+      "d5": -8.456,
       "trend20": "flat",
-      "z120": -0.381,
+      "z120": 0.01,
       "z_thin": false,
       "flag": false,
       "unit": "busd",
-      "ytd_abs": -105.697,
-      "ytd_pct": -99.721
+      "ytd_abs": -104.578,
+      "ytd_pct": -98.665
     },
     "tga": {
       "last": 849676.0,
@@ -187,153 +187,153 @@
       "ytd_pct": 1.477
     },
     "spx": {
-      "last": 7349.160156,
-      "last_date": "2026-12-21",
-      "n_obs": 263,
-      "d1": 47.830078,
-      "d5": 364.580078,
+      "last": 7378.439941,
+      "last_date": "2026-12-23",
+      "n_obs": 265,
+      "d1": 60.370117,
+      "d5": 404.359863,
       "trend20": "up",
-      "z120": -0.943,
+      "z120": -0.796,
       "z_thin": false,
       "flag": false,
       "unit": "index",
-      "ytd_abs": 503.660156,
-      "ytd_pct": 7.358
+      "ytd_abs": 532.939941,
+      "ytd_pct": 7.785
     },
     "ndx": {
-      "last": 25017.279297,
-      "last_date": "2026-12-21",
-      "n_obs": 266,
-      "d1": 129.099609,
-      "d5": 1708.529297,
+      "last": 25028.960938,
+      "last_date": "2026-12-23",
+      "n_obs": 268,
+      "d1": 282.980469,
+      "d5": 1580.460938,
       "trend20": "up",
-      "z120": -0.667,
+      "z120": -0.637,
       "z_thin": false,
       "flag": false,
       "unit": "index",
-      "ytd_abs": 1775.289063,
-      "ytd_pct": 7.638
+      "ytd_abs": 1786.970704,
+      "ytd_pct": 7.689
     },
     "rut": {
-      "last": 2695.659912,
-      "last_date": "2026-12-21",
-      "n_obs": 263,
-      "d1": 8.48999,
-      "d5": 75.079834,
-      "trend20": "up",
-      "z120": -1.359,
+      "last": 2688.780029,
+      "last_date": "2026-12-23",
+      "n_obs": 265,
+      "d1": 11.909912,
+      "d5": 82.010009,
+      "trend20": "flat",
+      "z120": -1.365,
       "z_thin": false,
       "flag": false,
       "unit": "index",
-      "ytd_abs": 213.75,
-      "ytd_pct": 8.612
+      "ytd_abs": 206.870117,
+      "ytd_pct": 8.335
     },
     "wti": {
-      "last": 81.940002,
-      "last_date": "2026-12-21",
-      "n_obs": 265,
-      "d1": 0.690002,
-      "d5": 4.420005,
+      "last": 81.290001,
+      "last_date": "2026-12-23",
+      "n_obs": 267,
+      "d1": -3.049995,
+      "d5": 2.950005,
       "trend20": "down",
-      "z120": -0.601,
+      "z120": -0.73,
       "z_thin": false,
       "flag": false,
       "unit": "usd",
-      "ytd_abs": 24.520004,
-      "ytd_pct": 42.703
+      "ytd_abs": 23.870003,
+      "ytd_pct": 41.571
     },
     "gold": {
-      "last": 3635.899902,
-      "last_date": "2026-12-21",
-      "n_obs": 265,
-      "d1": -42.0,
-      "d5": -53.700196,
+      "last": 3618.600098,
+      "last_date": "2026-12-23",
+      "n_obs": 267,
+      "d1": 11.300049,
+      "d5": -20.199951,
       "trend20": "up",
-      "z120": -1.8,
+      "z120": -1.79,
       "z_thin": false,
       "flag": true,
       "unit": "usd",
-      "ytd_abs": -689.700196,
-      "ytd_pct": -15.945
+      "ytd_abs": -707.0,
+      "ytd_pct": -16.345
     },
     "copper": {
-      "last": 5.416,
-      "last_date": "2026-12-21",
-      "n_obs": 265,
-      "d1": 0.033,
-      "d5": 0.181,
-      "trend20": "down",
-      "z120": -2.03,
+      "last": 5.411,
+      "last_date": "2026-12-23",
+      "n_obs": 267,
+      "d1": 0.0225,
+      "d5": 0.1885,
+      "trend20": "up",
+      "z120": -1.946,
       "z_thin": false,
       "flag": true,
       "unit": "usd",
-      "ytd_abs": -0.214,
-      "ytd_pct": -3.801
+      "ytd_abs": -0.219,
+      "ytd_pct": -3.89
     },
     "spy": {
-      "last": 731.47998,
-      "last_date": "2026-12-21",
-      "n_obs": 266,
-      "d1": 4.089965,
-      "d5": 34.049987,
+      "last": 734.440002,
+      "last_date": "2026-12-23",
+      "n_obs": 268,
+      "d1": 5.73999,
+      "d5": 38.289978,
       "trend20": "up",
-      "z120": -1.034,
+      "z120": -0.871,
       "z_thin": false,
       "flag": false,
       "unit": "usd",
-      "ytd_abs": 49.559997,
-      "ytd_pct": 7.268
+      "ytd_abs": 52.520019,
+      "ytd_pct": 7.702
     },
     "rsp": {
-      "last": 214.789993,
-      "last_date": "2026-12-21",
-      "n_obs": 266,
-      "d1": -0.25,
-      "d5": 4.559997,
+      "last": 216.059998,
+      "last_date": "2026-12-23",
+      "n_obs": 268,
+      "d1": 1.539994,
+      "d5": 7.099991,
       "trend20": "up",
-      "z120": -0.284,
+      "z120": 0.039,
       "z_thin": false,
       "flag": false,
       "unit": "usd",
-      "ytd_abs": 23.229995,
-      "ytd_pct": 12.127
+      "ytd_abs": 24.5,
+      "ytd_pct": 12.79
     },
     "smh": {
-      "last": 465.929993,
-      "last_date": "2026-12-21",
-      "n_obs": 266,
-      "d1": -4.679992,
-      "d5": 51.049988,
+      "last": 451.679993,
+      "last_date": "2026-12-23",
+      "n_obs": 268,
+      "d1": 7.829987,
+      "d5": 19.389984,
       "trend20": "up",
-      "z120": -1.224,
+      "z120": -1.41,
       "z_thin": false,
       "flag": false,
       "unit": "usd",
-      "ytd_abs": 105.799988,
-      "ytd_pct": 29.378
+      "ytd_abs": 91.549988,
+      "ytd_pct": 25.421
     }
   },
   "derived": {
     "s2s10": {
-      "last": 16.0,
-      "last_date": "2026-12-21",
-      "n_obs": 265,
-      "d1": -1.0,
-      "d5": 2.0,
+      "last": 17.0,
+      "last_date": "2026-12-23",
+      "n_obs": 267,
+      "d1": 0.0,
+      "d5": -2.0,
       "trend20": "down",
-      "z120": -1.967,
+      "z120": -1.793,
       "z_thin": false,
       "flag": true,
       "unit": "bp"
     },
     "s3m10y": {
       "last": 57.0,
-      "last_date": "2026-12-21",
-      "n_obs": 265,
-      "d1": 1.0,
-      "d5": 10.0,
-      "trend20": "down",
-      "z120": -1.501,
+      "last_date": "2026-12-23",
+      "n_obs": 267,
+      "d1": 0.0,
+      "d5": 6.0,
+      "trend20": "up",
+      "z120": -1.514,
       "z_thin": false,
       "flag": true,
       "unit": "bp"
@@ -342,78 +342,66 @@
       "ath": 7818.930176,
       "ath_date": "2026-10-06",
       "basis": "close",
-      "dist_pct": -6.008
+      "dist_pct": -5.634
     }
   },
   "flags": [
     {
       "series": "ust_3m",
-      "z120": 1.739,
-      "last": 4.45,
-      "last_date": "2026-12-21"
-    },
-    {
-      "series": "bkeven_10y",
-      "z120": -1.556,
-      "last": 2.14,
-      "last_date": "2026-12-18"
-    },
-    {
-      "series": "hy_oas",
-      "z120": 1.53,
-      "last": 3.65,
-      "last_date": "2026-12-18"
+      "z120": 1.717,
+      "last": 4.46,
+      "last_date": "2026-12-23"
     },
     {
       "series": "ig_oas",
-      "z120": 1.635,
+      "z120": 1.58,
       "last": 0.97,
-      "last_date": "2026-12-18"
+      "last_date": "2026-12-22"
     },
     {
       "series": "dxy",
-      "z120": 2.347,
-      "last": 106.160004,
-      "last_date": "2026-12-21"
+      "z120": 2.312,
+      "last": 106.370003,
+      "last_date": "2026-12-23"
     },
     {
       "series": "sofr",
-      "z120": 2.38,
-      "last": 4.18,
-      "last_date": "2026-12-18"
+      "z120": 2.186,
+      "last": 4.17,
+      "last_date": "2026-12-22"
     },
     {
       "series": "gold",
-      "z120": -1.8,
-      "last": 3635.899902,
-      "last_date": "2026-12-21"
+      "z120": -1.79,
+      "last": 3618.600098,
+      "last_date": "2026-12-23"
     },
     {
       "series": "copper",
-      "z120": -2.03,
-      "last": 5.416,
-      "last_date": "2026-12-21"
+      "z120": -1.946,
+      "last": 5.411,
+      "last_date": "2026-12-23"
     },
     {
       "series": "s2s10",
-      "z120": -1.967,
-      "last": 16.0,
-      "last_date": "2026-12-21"
+      "z120": -1.793,
+      "last": 17.0,
+      "last_date": "2026-12-23"
     },
     {
       "series": "s3m10y",
-      "z120": -1.501,
+      "z120": -1.514,
       "last": 57.0,
-      "last_date": "2026-12-21"
+      "last_date": "2026-12-23"
     }
   ],
   "long_history": {
     "ust_3m": {
       "start_date": "1981-09-01",
-      "end_date": "2026-12-21",
+      "end_date": "2026-12-23",
       "years": 45.3,
-      "n_obs": 11325,
-      "pct_rank_all_time": 55.4,
+      "n_obs": 11327,
+      "pct_rank_all_time": 55.5,
       "percentiles": {
         "min": 0.0,
         "p10": 0.07,
@@ -426,22 +414,22 @@
       "short_history": false,
       "modern_window_years_requested": 30,
       "modern_years": 30.0,
-      "modern_start_date": "1996-12-20",
-      "pct_rank_modern": 74.9,
+      "modern_start_date": "1996-12-23",
+      "pct_rank_modern": 75.0,
       "percentiles_modern": {
         "min": 0.0,
         "p10": 0.04,
         "p25": 0.14,
         "median": 1.73,
-        "p75": 4.47,
+        "p75": 4.46,
         "p90": 5.23,
         "max": 6.42
       },
       "regime_divergence_pts": 19.5,
       "regime_divergence": false,
       "most_recent_comparable": {
-        "date": "2025-06-13",
-        "value": 4.45,
+        "date": "2025-06-12",
+        "value": 4.46,
         "years_ago": 1.5,
         "recession_within_12m": []
       },
@@ -502,7 +490,7 @@
         }
       ],
       "lookback": {
-        "ext": 74.9,
+        "ext": 75.0,
         "side": "high",
         "gated": false,
         "short_history": false,
@@ -512,23 +500,23 @@
         "sessions_per_reading": 1,
         "gap_sensitive": false,
         "prior_end_by_gap_days": {
-          "90": "2025-06-13",
-          "180": "2025-06-13",
-          "365": "2025-06-13"
+          "90": "2025-06-12",
+          "180": "2025-06-12",
+          "365": "2025-06-12"
         },
-        "current_run_start": "2026-12-21",
+        "current_run_start": "2026-12-23",
         "current_run_sessions": 1,
         "current_run_total_sessions": 1,
-        "current_streak_start": "2026-12-21",
+        "current_streak_start": "2026-12-23",
         "current_run_unbroken": true,
         "current_run_years": 0.0,
-        "run_extreme": 4.45,
-        "run_extreme_date": "2026-12-21",
+        "run_extreme": 4.46,
+        "run_extreme_date": "2026-12-23",
         "today_is_run_extreme": true,
         "last_touch": {
           "start": "2022-12-27",
-          "end": "2025-06-13",
-          "n_obs": 490,
+          "end": "2025-06-12",
+          "n_obs": 486,
           "brief": false,
           "extreme": 5.63,
           "extreme_date": "2023-10-06",
@@ -537,17 +525,17 @@
         },
         "last_sustained": {
           "start": "2022-12-27",
-          "end": "2025-06-13",
-          "n_obs": 490,
+          "end": "2025-06-12",
+          "n_obs": 486,
           "years_since": 1.5
         },
         "record": false,
         "run_is_record": false,
         "track": [
           {
-            "entry": "2006-01-26",
+            "entry": "2006-01-30",
             "spx_12m": {
-              "return_pct": 11.6,
+              "return_pct": 11.2,
               "worst_drawdown_pct": -7.7
             },
             "recession_24m": {
@@ -555,10 +543,10 @@
               "recession": "2007-09 Global Financial Crisis",
               "months_after": 24
             },
-            "fed_funds_at_entry": 4.37,
-            "fed_funds_change_next_12m": 0.89,
+            "fed_funds_at_entry": 4.48,
+            "fed_funds_change_next_12m": 0.75,
             "end": "2007-09-04",
-            "n_obs": 393,
+            "n_obs": 391,
             "overlapping": []
           },
           {
@@ -572,8 +560,8 @@
             },
             "fed_funds_at_entry": 4.33,
             "fed_funds_change_next_12m": 1.0,
-            "end": "2025-06-13",
-            "n_obs": 490,
+            "end": "2025-06-12",
+            "n_obs": 486,
             "overlapping": [
               "2022-23 inflation-shock hiking cycle"
             ]
@@ -605,14 +593,14 @@
         "1990s": {
           "min": 2.67,
           "max": 8.26,
-          "share_at_or_above_pct": 71.7,
+          "share_at_or_above_pct": 71.6,
           "n_obs": 2503,
           "complete": true
         },
         "2000s": {
           "min": 0.0,
           "max": 6.42,
-          "share_at_or_above_pct": 27.9,
+          "share_at_or_above_pct": 27.8,
           "n_obs": 2501,
           "complete": true
         },
@@ -626,20 +614,20 @@
         "2020s": {
           "min": 0.0,
           "max": 5.63,
-          "share_at_or_above_pct": 28.1,
-          "n_obs": 1742,
+          "share_at_or_above_pct": 27.9,
+          "n_obs": 1744,
           "complete": false
         }
       },
-      "latest_value": 4.45,
-      "latest_date": "2026-12-21",
+      "latest_value": 4.46,
+      "latest_date": "2026-12-23",
       "label": "unusual lately; ordinary historically"
     },
     "ust_2y": {
       "start_date": "1976-06-01",
-      "end_date": "2026-12-21",
+      "end_date": "2026-12-23",
       "years": 50.6,
-      "n_obs": 12635,
+      "n_obs": 12637,
       "pct_rank_all_time": 53.5,
       "percentiles": {
         "min": 0.09,
@@ -653,7 +641,7 @@
       "short_history": false,
       "modern_window_years_requested": 30,
       "modern_years": 30.0,
-      "modern_start_date": "1996-12-20",
+      "modern_start_date": "1996-12-23",
       "pct_rank_modern": 84.2,
       "percentiles_modern": {
         "min": 0.09,
@@ -667,7 +655,7 @@
       "regime_divergence_pts": 30.7,
       "regime_divergence": true,
       "most_recent_comparable": {
-        "date": "2026-12-03",
+        "date": "2026-12-21",
         "value": 4.86,
         "years_ago": 0.0,
         "recession_within_12m": []
@@ -750,9 +738,9 @@
           "365": "2024-06-10"
         },
         "current_run_start": "2026-09-24",
-        "current_run_sessions": 9,
-        "current_run_total_sessions": 60,
-        "current_streak_start": "2026-12-21",
+        "current_run_sessions": 10,
+        "current_run_total_sessions": 62,
+        "current_streak_start": "2026-12-23",
         "current_run_unbroken": false,
         "current_run_years": 0.2,
         "run_extreme": 4.92,
@@ -873,21 +861,21 @@
         "2020s": {
           "min": 0.09,
           "max": 5.19,
-          "share_at_or_above_pct": 7.1,
-          "n_obs": 1742,
+          "share_at_or_above_pct": 7.2,
+          "n_obs": 1744,
           "complete": false
         }
       },
       "latest_value": 4.86,
-      "latest_date": "2026-12-21",
+      "latest_date": "2026-12-23",
       "label": "quiet lately; high vs. last 30 yrs (84th), about average since 1976 (54th)"
     },
     "ust_10y": {
       "start_date": "1962-01-02",
-      "end_date": "2026-12-21",
+      "end_date": "2026-12-23",
       "years": 65.0,
-      "n_obs": 16227,
-      "pct_rank_all_time": 46.5,
+      "n_obs": 16229,
+      "pct_rank_all_time": 46.6,
       "percentiles": {
         "min": 0.52,
         "p10": 2.24,
@@ -900,8 +888,8 @@
       "short_history": false,
       "modern_window_years_requested": 30,
       "modern_years": 30.0,
-      "modern_start_date": "1996-12-20",
-      "pct_rank_modern": 83.6,
+      "modern_start_date": "1996-12-23",
+      "pct_rank_modern": 83.7,
       "percentiles_modern": {
         "min": 0.52,
         "p10": 1.73,
@@ -916,7 +904,7 @@
       "most_recent_comparable": {
         "date": "2026-12-03",
         "value": 5.08,
-        "years_ago": 0.0,
+        "years_ago": 0.1,
         "recession_within_12m": []
       },
       "episodes_matching_or_exceeding": [
@@ -994,7 +982,7 @@
         }
       ],
       "lookback": {
-        "ext": 83.6,
+        "ext": 83.7,
         "side": "high",
         "gated": true,
         "short_history": false,
@@ -1010,8 +998,8 @@
         },
         "current_run_start": "2026-09-23",
         "current_run_sessions": 31,
-        "current_run_total_sessions": 61,
-        "current_streak_start": "2026-12-21",
+        "current_run_total_sessions": 63,
+        "current_streak_start": "2026-12-23",
         "current_run_unbroken": false,
         "current_run_years": 0.2,
         "run_extreme": 5.31,
@@ -1025,7 +1013,7 @@
         "last_touch": {
           "start": "2006-04-13",
           "end": "2007-07-19",
-          "n_obs": 92,
+          "n_obs": 89,
           "brief": false,
           "extreme": 5.26,
           "extreme_date": "2007-06-12",
@@ -1035,7 +1023,7 @@
         "last_sustained": {
           "start": "2006-04-13",
           "end": "2007-07-19",
-          "n_obs": 92,
+          "n_obs": 89,
           "years_since": 19.4
         },
         "record": false,
@@ -1055,7 +1043,7 @@
             "fed_funds_at_entry": 4.82,
             "fed_funds_change_next_12m": 0.43,
             "end": "2007-07-19",
-            "n_obs": 92,
+            "n_obs": 89,
             "overlapping": []
           }
         ],
@@ -1078,7 +1066,7 @@
         "1960s": {
           "min": 3.78,
           "max": 8.05,
-          "share_at_or_above_pct": 36.5,
+          "share_at_or_above_pct": 36.1,
           "n_obs": 1994,
           "complete": false
         },
@@ -1106,7 +1094,7 @@
         "2000s": {
           "min": 2.08,
           "max": 6.79,
-          "share_at_or_above_pct": 22.6,
+          "share_at_or_above_pct": 22.1,
           "n_obs": 2501,
           "complete": true
         },
@@ -1121,20 +1109,20 @@
           "min": 0.52,
           "max": 5.31,
           "share_at_or_above_pct": 1.7,
-          "n_obs": 1742,
+          "n_obs": 1744,
           "complete": false
         }
       },
-      "latest_value": 5.02,
-      "latest_date": "2026-12-21",
-      "label": "quiet lately; high vs. last 30 yrs (84th), about average since 1962 (46th)"
+      "latest_value": 5.03,
+      "latest_date": "2026-12-23",
+      "label": "quiet lately; high vs. last 30 yrs (84th), about average since 1962 (47th)"
     },
     "ust_30y": {
       "start_date": "1977-02-15",
-      "end_date": "2026-12-21",
-      "years": 49.8,
-      "n_obs": 11463,
-      "pct_rank_all_time": 47.2,
+      "end_date": "2026-12-23",
+      "years": 49.9,
+      "n_obs": 11465,
+      "pct_rank_all_time": 47.3,
       "percentiles": {
         "min": 0.99,
         "p10": 2.78,
@@ -1147,8 +1135,8 @@
       "short_history": false,
       "modern_window_years_requested": 30,
       "modern_years": 30.0,
-      "modern_start_date": "1996-12-20",
-      "pct_rank_modern": 83.1,
+      "modern_start_date": "1996-12-23",
+      "pct_rank_modern": 83.3,
       "percentiles_modern": {
         "min": 0.99,
         "p10": 2.32,
@@ -1158,12 +1146,12 @@
         "p90": 5.84,
         "max": 7.17
       },
-      "regime_divergence_pts": 35.9,
+      "regime_divergence_pts": 36.0,
       "regime_divergence": true,
       "most_recent_comparable": {
         "date": "2026-12-03",
         "value": 5.42,
-        "years_ago": 0.0,
+        "years_ago": 0.1,
         "recession_within_12m": []
       },
       "episodes_matching_or_exceeding": [
@@ -1229,12 +1217,12 @@
         }
       ],
       "lookback": {
-        "ext": 83.1,
+        "ext": 83.3,
         "side": "high",
         "gated": true,
         "short_history": false,
         "history_start": "1977-02-15",
-        "history_years": 49.8,
+        "history_years": 49.9,
         "cadence": "daily",
         "sessions_per_reading": 1,
         "gap_sensitive": false,
@@ -1244,9 +1232,9 @@
           "365": "2002-02-14"
         },
         "current_run_start": "2026-09-24",
-        "current_run_sessions": 28,
-        "current_run_total_sessions": 60,
-        "current_streak_start": "2026-12-21",
+        "current_run_sessions": 26,
+        "current_run_total_sessions": 62,
+        "current_streak_start": "2026-12-23",
         "current_run_unbroken": false,
         "current_run_years": 0.2,
         "run_extreme": 5.67,
@@ -1255,16 +1243,16 @@
         "run_extreme_prior": {
           "end": "2001-07-11",
           "n_obs": 5791,
-          "years_since": 25.4
+          "years_since": 25.5
         },
         "last_touch": {
           "start": "1977-02-15",
           "end": "2002-02-14",
-          "n_obs": 6039,
+          "n_obs": 6028,
           "brief": false,
           "extreme": 15.21,
           "extreme_date": "1981-10-26",
-          "years_since": 24.8,
+          "years_since": 24.9,
           "overlapping": [
             "2001 recession (dot-com bust)",
             "2000-02 dot-com bear market"
@@ -1273,8 +1261,8 @@
         "last_sustained": {
           "start": "1977-02-15",
           "end": "2002-02-14",
-          "n_obs": 6039,
-          "years_since": 24.8
+          "n_obs": 6028,
+          "years_since": 24.9
         },
         "record": false,
         "run_is_record": false,
@@ -1319,7 +1307,7 @@
         "2000s": {
           "min": 2.53,
           "max": 6.75,
-          "share_at_or_above_pct": 29.6,
+          "share_at_or_above_pct": 28.9,
           "n_obs": 1507,
           "complete": true
         },
@@ -1333,22 +1321,22 @@
         "2020s": {
           "min": 0.99,
           "max": 5.67,
-          "share_at_or_above_pct": 1.5,
-          "n_obs": 1742,
+          "share_at_or_above_pct": 1.4,
+          "n_obs": 1744,
           "complete": false
         }
       },
       "exclude_note": "30Y readings from 2002-02-19 to 2006-02-08 excluded: Treasury had suspended the 30-year bond, so values in that window are not genuine 30Y constant-maturity prints.",
-      "latest_value": 5.41,
-      "latest_date": "2026-12-21",
+      "latest_value": 5.42,
+      "latest_date": "2026-12-23",
       "label": "quiet lately; high vs. last 30 yrs (83rd), about average since 1977 (47th)"
     },
     "tips_10y_real": {
       "start_date": "2003-01-02",
-      "end_date": "2026-12-18",
+      "end_date": "2026-12-22",
       "years": 24.0,
-      "n_obs": 5995,
-      "pct_rank_all_time": 99.2,
+      "n_obs": 5997,
+      "pct_rank_all_time": 99.3,
       "percentiles": {
         "min": -1.19,
         "p10": -0.57,
@@ -1363,8 +1351,8 @@
       "regime_divergence": false,
       "regime_divergence_pts": null,
       "most_recent_comparable": {
-        "date": "2026-12-17",
-        "value": 2.86,
+        "date": "2026-12-21",
+        "value": 2.87,
         "years_ago": 0.0,
         "recession_within_12m": []
       },
@@ -1383,7 +1371,7 @@
         }
       ],
       "lookback": {
-        "ext": 99.2,
+        "ext": 99.3,
         "side": "high",
         "gated": true,
         "short_history": false,
@@ -1397,10 +1385,10 @@
           "180": "2008-11-24",
           "365": "2008-11-24"
         },
-        "current_run_start": "2026-09-24",
-        "current_run_sessions": 27,
+        "current_run_start": "2026-09-28",
+        "current_run_sessions": 26,
         "current_run_total_sessions": 59,
-        "current_streak_start": "2026-12-17",
+        "current_streak_start": "2026-12-21",
         "current_run_unbroken": false,
         "current_run_years": 0.2,
         "run_extreme": 2.95,
@@ -1414,7 +1402,7 @@
         "last_touch": {
           "start": "2008-10-10",
           "end": "2008-11-24",
-          "n_obs": 23,
+          "n_obs": 21,
           "brief": false,
           "extreme": 3.15,
           "extreme_date": "2008-11-21",
@@ -1426,7 +1414,7 @@
         "last_sustained": {
           "start": "2008-10-10",
           "end": "2008-11-24",
-          "n_obs": 23,
+          "n_obs": 21,
           "years_since": 18.1
         },
         "record": false,
@@ -1445,7 +1433,7 @@
             "fed_funds_at_entry": 0.79,
             "fed_funds_change_next_12m": -0.67,
             "end": "2008-11-24",
-            "n_obs": 23,
+            "n_obs": 21,
             "overlapping": [
               "2007-09 Global Financial Crisis"
             ]
@@ -1466,8 +1454,8 @@
           "regimes_over_max_years": 0
         }
       },
-      "latest_value": 2.84,
-      "latest_date": "2026-12-18",
+      "latest_value": 2.86,
+      "latest_date": "2026-12-22",
       "label": "quiet lately; extreme since 2003 (short record); Cleveland model: high vs. last 30 yrs (81st), about average since 1982 (54th)",
       "tips_window_divergence": true,
       "cleveland_pct_all_time": 54.4,
@@ -1475,10 +1463,10 @@
     },
     "bkeven_10y": {
       "start_date": "2003-01-02",
-      "end_date": "2026-12-18",
+      "end_date": "2026-12-22",
       "years": 24.0,
-      "n_obs": 5995,
-      "pct_rank_all_time": 41.4,
+      "n_obs": 5997,
+      "pct_rank_all_time": 43.5,
       "percentiles": {
         "min": 0.04,
         "p10": 1.6,
@@ -1495,7 +1483,7 @@
       "most_recent_comparable": {
         "date": "2026-12-02",
         "value": 2.16,
-        "years_ago": 0.0,
+        "years_ago": 0.1,
         "recession_within_12m": []
       },
       "episodes_matching_or_exceeding": [
@@ -1537,7 +1525,7 @@
         }
       ],
       "lookback": {
-        "ext": 58.6,
+        "ext": 56.5,
         "side": "low",
         "gated": false,
         "short_history": false,
@@ -1547,14 +1535,14 @@
         "sessions_per_reading": 1,
         "gap_sensitive": false,
         "prior_end_by_gap_days": {
-          "90": "2024-09-18",
-          "180": "2024-09-18",
-          "365": "2024-09-18"
+          "90": "2024-09-27",
+          "180": "2024-09-27",
+          "365": "2024-09-27"
         },
-        "current_run_start": "2026-11-23",
-        "current_run_sessions": 15,
-        "current_run_total_sessions": 19,
-        "current_streak_start": "2026-12-03",
+        "current_run_start": "2026-11-19",
+        "current_run_sessions": 22,
+        "current_run_total_sessions": 23,
+        "current_streak_start": "2026-12-02",
         "current_run_unbroken": false,
         "current_run_years": 0.1,
         "run_extreme": 2.07,
@@ -1566,9 +1554,9 @@
           "years_since": 2.3
         },
         "last_touch": {
-          "start": "2022-12-16",
-          "end": "2024-09-18",
-          "n_obs": 33,
+          "start": "2022-09-30",
+          "end": "2024-09-27",
+          "n_obs": 51,
           "brief": false,
           "extreme": 2.02,
           "extreme_date": "2024-09-10",
@@ -1576,9 +1564,9 @@
           "overlapping": []
         },
         "last_sustained": {
-          "start": "2022-12-16",
-          "end": "2024-09-18",
-          "n_obs": 33,
+          "start": "2022-09-30",
+          "end": "2024-09-27",
+          "n_obs": 51,
           "years_since": 2.2
         },
         "record": false,
@@ -1595,23 +1583,23 @@
             },
             "fed_funds_at_entry": 1.3,
             "fed_funds_change_next_12m": -0.29,
-            "end": "2003-10-09",
-            "n_obs": 178,
+            "end": "2004-01-14",
+            "n_obs": 183,
             "overlapping": []
           },
           {
-            "entry": "2022-12-16",
+            "entry": "2022-09-30",
             "spx_12m": {
-              "return_pct": 23.1,
-              "worst_drawdown_pct": -10.3
+              "return_pct": 19.6,
+              "worst_drawdown_pct": -7.8
             },
             "recession_24m": {
               "status": "no"
             },
-            "fed_funds_at_entry": 4.33,
-            "fed_funds_change_next_12m": 1.0,
-            "end": "2024-09-18",
-            "n_obs": 33,
+            "fed_funds_at_entry": 3.08,
+            "fed_funds_change_next_12m": 2.25,
+            "end": "2024-09-27",
+            "n_obs": 51,
             "overlapping": [
               "2022-23 inflation-shock hiking cycle"
             ]
@@ -1632,16 +1620,16 @@
           "regimes_over_max_years": 1
         }
       },
-      "latest_value": 2.14,
-      "latest_date": "2026-12-18",
-      "label": "unusual lately; ordinary since 2003 (short record)"
+      "latest_value": 2.16,
+      "latest_date": "2026-12-22",
+      "label": "quiet lately; ordinary since 2003 (short record)"
     },
     "sofr": {
       "start_date": "1954-07-01",
-      "end_date": "2026-12-18",
+      "end_date": "2026-12-22",
       "years": 72.5,
-      "n_obs": 26460,
-      "pct_rank_all_time": 49.6,
+      "n_obs": 26462,
+      "pct_rank_all_time": 49.5,
       "percentiles": {
         "min": 0.04,
         "p10": 0.16,
@@ -1654,7 +1642,7 @@
       "short_history": false,
       "modern_window_years_requested": 30,
       "modern_years": 30.0,
-      "modern_start_date": "1996-12-17",
+      "modern_start_date": "1996-12-21",
       "pct_rank_modern": 69.3,
       "percentiles_modern": {
         "min": 0.04,
@@ -1665,11 +1653,11 @@
         "p90": 5.33,
         "max": 7.07
       },
-      "regime_divergence_pts": 19.7,
+      "regime_divergence_pts": 19.8,
       "regime_divergence": false,
       "most_recent_comparable": {
-        "date": "2026-12-16",
-        "value": 4.18,
+        "date": "2026-12-21",
+        "value": 4.17,
         "years_ago": 0.0,
         "recession_within_12m": []
       },
@@ -1781,10 +1769,10 @@
           "365": "2025-09-17"
         },
         "current_run_start": "2026-12-15",
-        "current_run_sessions": 3,
-        "current_run_total_sessions": 4,
-        "current_streak_start": "2026-12-18",
-        "current_run_unbroken": false,
+        "current_run_sessions": 6,
+        "current_run_total_sessions": 6,
+        "current_streak_start": "2026-12-15",
+        "current_run_unbroken": true,
         "current_run_years": 0.0,
         "run_extreme": 4.2,
         "run_extreme_date": "2026-12-15",
@@ -1824,8 +1812,8 @@
             },
             "fed_funds_at_entry": 4.24,
             "fed_funds_change_next_12m": 0.99,
-            "end": "2008-01-17",
-            "n_obs": 751,
+            "end": "2008-01-21",
+            "n_obs": 755,
             "overlapping": [
               "2007-09 Global Financial Crisis"
             ]
@@ -1881,7 +1869,7 @@
         "1970s": {
           "min": 2.25,
           "max": 17.6,
-          "share_at_or_above_pct": 94.0,
+          "share_at_or_above_pct": 94.1,
           "n_obs": 3652,
           "complete": true
         },
@@ -1895,14 +1883,14 @@
         "1990s": {
           "min": 2.58,
           "max": 10.39,
-          "share_at_or_above_pct": 76.0,
+          "share_at_or_above_pct": 76.2,
           "n_obs": 3652,
           "complete": true
         },
         "2000s": {
           "min": 0.05,
           "max": 7.03,
-          "share_at_or_above_pct": 34.2,
+          "share_at_or_above_pct": 34.4,
           "n_obs": 3653,
           "complete": true
         },
@@ -1917,27 +1905,27 @@
           "min": 0.04,
           "max": 5.33,
           "share_at_or_above_pct": 39.9,
-          "n_obs": 2534,
+          "n_obs": 2536,
           "complete": false
         }
       },
       "proxy_note": "SOFR itself only exists from 2018; this uses the effective fed funds rate, its long-run predecessor as the economy's overnight rate.",
-      "latest_value": 4.18,
-      "latest_date": "2026-12-18",
+      "latest_value": 4.17,
+      "latest_date": "2026-12-22",
       "label": "unusual lately; ordinary historically"
     },
     "hy_oas": {
       "start_date": "2023-11-24",
-      "end_date": "2026-12-18",
+      "end_date": "2026-12-22",
       "years": 3.1,
-      "n_obs": 804,
-      "pct_rank_all_time": 93.4,
+      "n_obs": 806,
+      "pct_rank_all_time": 91.9,
       "percentiles": {
         "min": 2.59,
         "p10": 2.69,
         "p25": 2.8,
         "median": 3.04,
-        "p75": 3.24,
+        "p75": 3.25,
         "p90": 3.52,
         "max": 4.61
       },
@@ -1946,14 +1934,14 @@
       "regime_divergence": false,
       "regime_divergence_pts": null,
       "most_recent_comparable": {
-        "date": "2026-12-17",
-        "value": 3.71,
+        "date": "2026-12-18",
+        "value": 3.65,
         "years_ago": 0.0,
         "recession_within_12m": []
       },
       "episodes_matching_or_exceeding": [],
       "lookback": {
-        "ext": 93.4,
+        "ext": 91.9,
         "side": "high",
         "gated": false,
         "short_history": true,
@@ -1968,9 +1956,9 @@
           "365": "2025-05-07"
         },
         "current_run_start": "2026-11-20",
-        "current_run_sessions": 13,
-        "current_run_total_sessions": 21,
-        "current_streak_start": "2026-12-09",
+        "current_run_sessions": 18,
+        "current_run_total_sessions": 23,
+        "current_streak_start": "2026-12-22",
         "current_run_unbroken": false,
         "current_run_years": 0.1,
         "run_extreme": 3.91,
@@ -1984,7 +1972,7 @@
         "last_touch": {
           "start": "2023-11-24",
           "end": "2025-05-07",
-          "n_obs": 42,
+          "n_obs": 50,
           "brief": false,
           "extreme": 4.61,
           "extreme_date": "2025-04-07",
@@ -1994,7 +1982,7 @@
         "last_sustained": {
           "start": "2023-11-24",
           "end": "2025-05-07",
-          "n_obs": 42,
+          "n_obs": 50,
           "years_since": 1.6
         },
         "record": false,
@@ -2012,7 +2000,7 @@
             "fed_funds_at_entry": 5.33,
             "fed_funds_change_next_12m": -0.75,
             "end": "2025-05-07",
-            "n_obs": 42,
+            "n_obs": 50,
             "overlapping": []
           }
         ],
@@ -2031,22 +2019,22 @@
           "regimes_over_max_years": 0
         }
       },
-      "latest_value": 3.65,
-      "latest_date": "2026-12-18",
-      "label": "unusual lately; 3-yr record only"
+      "latest_value": 3.58,
+      "latest_date": "2026-12-22",
+      "label": "quiet lately; 3-yr record only"
     },
     "ig_oas": {
       "start_date": "2023-11-24",
-      "end_date": "2026-12-18",
+      "end_date": "2026-12-22",
       "years": 3.1,
-      "n_obs": 803,
+      "n_obs": 805,
       "pct_rank_all_time": 84.3,
       "percentiles": {
         "min": 0.73,
         "p10": 0.76,
         "p25": 0.8,
         "median": 0.85,
-        "p75": 0.93,
+        "p75": 0.94,
         "p90": 1.01,
         "max": 1.21
       },
@@ -2055,8 +2043,8 @@
       "regime_divergence": false,
       "regime_divergence_pts": null,
       "most_recent_comparable": {
-        "date": "2026-12-17",
-        "value": 0.99,
+        "date": "2026-12-18",
+        "value": 0.97,
         "years_ago": 0.0,
         "recession_within_12m": []
       },
@@ -2077,9 +2065,9 @@
           "365": "2025-05-12"
         },
         "current_run_start": "2026-11-20",
-        "current_run_sessions": 13,
-        "current_run_total_sessions": 21,
-        "current_streak_start": "2026-12-10",
+        "current_run_sessions": 14,
+        "current_run_total_sessions": 23,
+        "current_streak_start": "2026-12-22",
         "current_run_unbroken": false,
         "current_run_years": 0.1,
         "run_extreme": 1.03,
@@ -2142,7 +2130,7 @@
       },
       "proxy_key": "baa_10y_spread",
       "latest_value": 0.97,
-      "latest_date": "2026-12-18",
+      "latest_date": "2026-12-22",
       "label": "unusual lately; 3-yr record only"
     },
     "baa_10y_spread": {
@@ -2464,24 +2452,24 @@
     },
     "s2s10": {
       "start_date": "1976-06-01",
-      "end_date": "2026-12-21",
+      "end_date": "2026-12-23",
       "years": 50.6,
-      "n_obs": 12635,
-      "pct_rank_all_time": 23.2,
+      "n_obs": 12637,
+      "pct_rank_all_time": 23.9,
       "percentiles": {
         "min": -2.41,
         "p10": -0.26,
         "p25": 0.19,
         "median": 0.77,
         "p75": 1.47,
-        "p90": 2.19,
+        "p90": 2.18,
         "max": 2.91
       },
       "short_history": false,
       "modern_window_years_requested": 30,
       "modern_years": 30.0,
-      "modern_start_date": "1996-12-20",
-      "pct_rank_modern": 22.3,
+      "modern_start_date": "1996-12-23",
+      "pct_rank_modern": 23.3,
       "percentiles_modern": {
         "min": -1.08,
         "p10": -0.13,
@@ -2491,7 +2479,7 @@
         "p90": 2.35,
         "max": 2.91
       },
-      "regime_divergence_pts": 0.9,
+      "regime_divergence_pts": 0.6,
       "regime_divergence": false,
       "most_recent_comparable": {
         "date": "2026-12-18",
@@ -2616,7 +2604,7 @@
         }
       ],
       "lookback": {
-        "ext": 77.7,
+        "ext": 76.7,
         "side": "low",
         "gated": false,
         "short_history": false,
@@ -2631,8 +2619,8 @@
           "365": "2024-12-18"
         },
         "current_run_start": "2026-12-09",
-        "current_run_sessions": 5,
-        "current_run_total_sessions": 9,
+        "current_run_sessions": 8,
+        "current_run_total_sessions": 11,
         "current_streak_start": "2026-12-21",
         "current_run_unbroken": false,
         "current_run_years": 0.0,
@@ -2645,9 +2633,9 @@
           "years_since": 2.0
         },
         "last_touch": {
-          "start": "2022-03-28",
+          "start": "2022-03-18",
           "end": "2024-12-18",
-          "n_obs": 628,
+          "n_obs": 634,
           "brief": false,
           "extreme": -1.08,
           "extreme_date": "2023-07-03",
@@ -2655,9 +2643,9 @@
           "overlapping": []
         },
         "last_sustained": {
-          "start": "2022-03-28",
+          "start": "2022-03-18",
           "end": "2024-12-18",
-          "n_obs": 628,
+          "n_obs": 634,
           "years_since": 2.0
         },
         "record": false,
@@ -2677,7 +2665,7 @@
             "fed_funds_at_entry": 7.75,
             "fed_funds_change_next_12m": 2.47,
             "end": "1982-07-19",
-            "n_obs": 880,
+            "n_obs": 885,
             "overlapping": [
               "1980 recession (first Volcker)",
               "1981-82 recession (second Volcker)"
@@ -2696,23 +2684,23 @@
             },
             "fed_funds_at_entry": 8.55,
             "fed_funds_change_next_12m": 0.18,
-            "end": "1990-06-28",
-            "n_obs": 369,
+            "end": "1990-07-11",
+            "n_obs": 375,
             "overlapping": []
           },
           {
-            "entry": "1997-11-14",
+            "entry": "1997-11-13",
             "spx_12m": {
-              "return_pct": 22.4,
+              "return_pct": 22.8,
               "worst_drawdown_pct": -19.3
             },
             "recession_24m": {
               "status": "no"
             },
-            "fed_funds_at_entry": 5.44,
-            "fed_funds_change_next_12m": -0.46,
+            "fed_funds_at_entry": 5.5,
+            "fed_funds_change_next_12m": -0.52,
             "end": "2001-01-02",
-            "n_obs": 516,
+            "n_obs": 535,
             "overlapping": [
               "1997-98 Asian financial crisis",
               "1998 LTCM / Russia default crisis",
@@ -2730,8 +2718,8 @@
             },
             "fed_funds_at_entry": 3.54,
             "fed_funds_change_next_12m": 1.71,
-            "end": "2007-07-16",
-            "n_obs": 405,
+            "end": "2007-07-24",
+            "n_obs": 419,
             "overlapping": []
           },
           {
@@ -2748,7 +2736,7 @@
             "fed_funds_at_entry": 2.19,
             "fed_funds_change_next_12m": -0.64,
             "end": "2020-03-09",
-            "n_obs": 116,
+            "n_obs": 152,
             "overlapping": [
               "2020 COVID recession",
               "2018 Q4 selloff (QT + rate-hike scare)",
@@ -2756,18 +2744,18 @@
             ]
           },
           {
-            "entry": "2022-03-28",
+            "entry": "2022-03-18",
             "spx_12m": {
-              "return_pct": -13.2,
+              "return_pct": -11.5,
               "worst_drawdown_pct": -22.8
             },
             "recession_24m": {
               "status": "no"
             },
             "fed_funds_at_entry": 0.33,
-            "fed_funds_change_next_12m": 4.5,
+            "fed_funds_change_next_12m": 4.25,
             "end": "2024-12-18",
-            "n_obs": 628,
+            "n_obs": 634,
             "overlapping": [
               "2022-23 inflation-shock hiking cycle"
             ]
@@ -2793,55 +2781,55 @@
         "1970s": {
           "min": -1.69,
           "max": 1.61,
-          "share_at_or_above_pct": 59.5,
+          "share_at_or_above_pct": 59.1,
           "n_obs": 892,
           "complete": false
         },
         "1980s": {
           "min": -2.41,
           "max": 1.67,
-          "share_at_or_above_pct": 69.5,
+          "share_at_or_above_pct": 69.3,
           "n_obs": 2495,
           "complete": true
         },
         "1990s": {
           "min": -0.14,
           "max": 2.65,
-          "share_at_or_above_pct": 84.8,
+          "share_at_or_above_pct": 83.7,
           "n_obs": 2503,
           "complete": true
         },
         "2000s": {
           "min": -0.52,
           "max": 2.82,
-          "share_at_or_above_pct": 74.9,
+          "share_at_or_above_pct": 74.5,
           "n_obs": 2501,
           "complete": true
         },
         "2010s": {
           "min": -0.04,
           "max": 2.91,
-          "share_at_or_above_pct": 97.0,
+          "share_at_or_above_pct": 95.7,
           "n_obs": 2501,
           "complete": true
         },
         "2020s": {
           "min": -1.08,
           "max": 1.59,
-          "share_at_or_above_pct": 63.5,
-          "n_obs": 1742,
+          "share_at_or_above_pct": 63.1,
+          "n_obs": 1744,
           "complete": false
         }
       },
-      "latest_value": 0.16,
-      "latest_date": "2026-12-21",
+      "latest_value": 0.17,
+      "latest_date": "2026-12-23",
       "label": "unusual lately; ordinary historically"
     },
     "s3m10y": {
       "start_date": "1981-09-01",
-      "end_date": "2026-12-21",
+      "end_date": "2026-12-23",
       "years": 45.3,
-      "n_obs": 11325,
+      "n_obs": 11327,
       "pct_rank_all_time": 25.3,
       "percentiles": {
         "min": -1.89,
@@ -2855,13 +2843,13 @@
       "short_history": false,
       "modern_window_years_requested": 30,
       "modern_years": 30.0,
-      "modern_start_date": "1996-12-20",
+      "modern_start_date": "1996-12-23",
       "pct_rank_modern": 31.6,
       "percentiles_modern": {
         "min": -1.89,
         "p10": -0.3,
         "p25": 0.34,
-        "median": 1.29,
+        "median": 1.28,
         "p75": 2.27,
         "p90": 3.12,
         "max": 3.85
@@ -3000,8 +2988,8 @@
           "365": "2020-09-29"
         },
         "current_run_start": "2022-07-13",
-        "current_run_sessions": 927,
-        "current_run_total_sessions": 1110,
+        "current_run_sessions": 929,
+        "current_run_total_sessions": 1112,
         "current_streak_start": "2026-12-18",
         "current_run_unbroken": false,
         "current_run_years": 4.4,
@@ -3187,49 +3175,49 @@
         "2020s": {
           "min": -1.89,
           "max": 2.27,
-          "share_at_or_above_pct": 38.9,
-          "n_obs": 1742,
+          "share_at_or_above_pct": 38.8,
+          "n_obs": 1744,
           "complete": false
         }
       },
       "latest_value": 0.57,
-      "latest_date": "2026-12-21",
+      "latest_date": "2026-12-23",
       "label": "unusual lately; ordinary historically"
     },
     "dxy": {
       "start_date": "1971-01-04",
-      "end_date": "2026-12-21",
+      "end_date": "2026-12-23",
       "years": 56.0,
-      "n_obs": 14244,
-      "pct_rank_all_time": 80.5,
+      "n_obs": 14246,
+      "pct_rank_all_time": 80.9,
       "percentiles": {
         "min": 71.330002,
         "p10": 81.459999,
         "p25": 87.940002,
         "median": 96.07,
-        "p75": 103.809998,
+        "p75": 103.82,
         "p90": 115.019997,
         "max": 164.720001
       },
       "short_history": false,
       "modern_window_years_requested": 30,
       "modern_years": 30.0,
-      "modern_start_date": "1996-12-20",
-      "pct_rank_modern": 89.1,
+      "modern_start_date": "1996-12-23",
+      "pct_rank_modern": 89.5,
       "percentiles_modern": {
         "min": 71.330002,
         "p10": 79.489998,
         "p25": 84.349998,
-        "median": 95.190002,
-        "p75": 100.529999,
+        "median": 95.199997,
+        "p75": 100.540001,
         "p90": 106.639999,
         "max": 120.900002
       },
       "regime_divergence_pts": 8.6,
       "regime_divergence": false,
       "most_recent_comparable": {
-        "date": "2026-12-18",
-        "value": 106.290001,
+        "date": "2026-12-16",
+        "value": 106.620003,
         "years_ago": 0.0,
         "recession_within_12m": []
       },
@@ -3266,7 +3254,7 @@
         }
       ],
       "lookback": {
-        "ext": 89.1,
+        "ext": 89.5,
         "side": "high",
         "gated": true,
         "short_history": false,
@@ -3281,9 +3269,9 @@
           "365": "2025-03-03"
         },
         "current_run_start": "2026-12-16",
-        "current_run_sessions": 3,
-        "current_run_total_sessions": 4,
-        "current_streak_start": "2026-12-18",
+        "current_run_sessions": 2,
+        "current_run_total_sessions": 6,
+        "current_streak_start": "2026-12-23",
         "current_run_unbroken": false,
         "current_run_years": 0.0,
         "run_extreme": 106.62,
@@ -3295,19 +3283,19 @@
           "years_since": 1.8
         },
         "last_touch": {
-          "start": "2022-07-04",
+          "start": "2024-11-13",
           "end": "2025-03-03",
-          "n_obs": 189,
+          "n_obs": 64,
           "brief": false,
-          "extreme": 114.11,
-          "extreme_date": "2022-09-26",
+          "extreme": 109.96,
+          "extreme_date": "2025-01-13",
           "years_since": 1.8,
           "overlapping": []
         },
         "last_sustained": {
-          "start": "2022-07-04",
+          "start": "2024-11-13",
           "end": "2025-03-03",
-          "n_obs": 189,
+          "n_obs": 64,
           "years_since": 1.8
         },
         "record": false,
@@ -3324,8 +3312,8 @@
             },
             "fed_funds_at_entry": 5.5,
             "fed_funds_change_next_12m": -1.75,
-            "end": "1974-01-31",
-            "n_obs": 540,
+            "end": "1974-01-29",
+            "n_obs": 539,
             "overlapping": [
               "1973-75 oil-shock recession"
             ]
@@ -3341,25 +3329,25 @@
             },
             "fed_funds_at_entry": 4.76,
             "fed_funds_change_next_12m": -0.1,
-            "end": "1976-12-02",
-            "n_obs": 87,
+            "end": "1976-08-15",
+            "n_obs": 70,
             "overlapping": []
           },
           {
-            "entry": "2000-03-06",
+            "entry": "2000-04-17",
             "spx_12m": {
-              "return_pct": -9.9,
-              "worst_drawdown_pct": -19.2
+              "return_pct": -15.0,
+              "worst_drawdown_pct": -27.5
             },
             "recession_24m": {
               "status": "yes",
               "recession": "2001 recession (dot-com bust)",
-              "months_after": 13
+              "months_after": 12
             },
-            "fed_funds_at_entry": 5.73,
-            "fed_funds_change_next_12m": -0.34,
+            "fed_funds_at_entry": 6.18,
+            "fed_funds_change_next_12m": -1.19,
             "end": "2002-12-03",
-            "n_obs": 640,
+            "n_obs": 633,
             "overlapping": [
               "2001 recession (dot-com bust)",
               "2000-02 dot-com bear market"
@@ -3376,22 +3364,38 @@
             },
             "fed_funds_at_entry": 1.58,
             "fed_funds_change_next_12m": 3.5,
-            "end": "2025-03-03",
-            "n_obs": 189,
+            "end": "2023-10-31",
+            "n_obs": 104,
             "overlapping": [
               "2022-23 inflation-shock hiking cycle"
             ]
+          },
+          {
+            "entry": "2024-11-13",
+            "spx_12m": {
+              "return_pct": 12.6,
+              "worst_drawdown_pct": -18.9
+            },
+            "recession_24m": {
+              "status": "pending"
+            },
+            "fed_funds_at_entry": 4.58,
+            "fed_funds_change_next_12m": -0.7,
+            "end": "2025-03-03",
+            "n_obs": 64,
+            "overlapping": []
           }
         ],
         "track_summary": {
-          "n": 4,
-          "small_n": true,
-          "n_spx_known": 4,
+          "n": 5,
+          "small_n": false,
+          "n_spx_known": 5,
           "n_spx_negative": 1,
           "n_recession_yes": 1,
           "n_recession_no": 3,
-          "n_recession_pending": 0,
-          "n_recession_in_progress": 0
+          "n_recession_pending": 1,
+          "n_recession_in_progress": 0,
+          "spx_12m_median_pct": 12.0
         },
         "track_excluded": {
           "blips_under_min_obs": 0,
@@ -3402,14 +3406,14 @@
         "1970s": {
           "min": 82.07,
           "max": 120.55,
-          "share_at_or_above_pct": 28.0,
+          "share_at_or_above_pct": 27.2,
           "n_obs": 2243,
           "complete": false
         },
         "1980s": {
           "min": 84.12,
           "max": 164.72,
-          "share_at_or_above_pct": 51.8,
+          "share_at_or_above_pct": 51.5,
           "n_obs": 2548,
           "complete": true
         },
@@ -3423,7 +3427,7 @@
         "2000s": {
           "min": 71.33,
           "max": 120.9,
-          "share_at_or_above_pct": 25.2,
+          "share_at_or_above_pct": 24.9,
           "n_obs": 2543,
           "complete": true
         },
@@ -3437,13 +3441,13 @@
         "2020s": {
           "min": 89.44,
           "max": 114.11,
-          "share_at_or_above_pct": 10.7,
-          "n_obs": 1786,
+          "share_at_or_above_pct": 9.5,
+          "n_obs": 1788,
           "complete": false
         }
       },
-      "latest_value": 106.160004,
-      "latest_date": "2026-12-21",
+      "latest_value": 106.370003,
+      "latest_date": "2026-12-23",
       "label": "unusual lately; historically extreme"
     },
     "real10_cleveland": {
@@ -4150,7 +4154,7 @@
         "mode": "bp",
         "change": 139.0,
         "direction": "up",
-        "rank": 10,
+        "rank": 9,
         "n_years": 50,
         "first_year": 1977,
         "median_prior": 7.0,
@@ -4158,31 +4162,31 @@
         "years_more_extreme": [
           {
             "year": 2022,
-            "change": 348.0
+            "change": 358.0
           },
           {
             "year": 1994,
-            "change": 333.0
-          },
-          {
-            "year": 1980,
-            "change": 282.0
+            "change": 349.0
           },
           {
             "year": 1978,
-            "change": 276.0
+            "change": 274.0
           },
           {
             "year": 1977,
-            "change": 182.0
+            "change": 190.0
+          },
+          {
+            "year": 1980,
+            "change": 181.0
           },
           {
             "year": 1999,
-            "change": 167.0
+            "change": 170.0
           },
           {
             "year": 1987,
-            "change": 149.0
+            "change": 148.0
           },
           {
             "year": 1979,
@@ -4195,7 +4199,7 @@
         "side": "high",
         "share_of_days_pct": 16.8,
         "history_start": "1977-06-01",
-        "current_run_start": "2026-12-21",
+        "current_run_start": "2026-12-23",
         "n_briefer_excluded": 0,
         "briefer_excluded_starts": [],
         "track": [
@@ -4372,57 +4376,57 @@
     "ust_10y": {
       "ytd": {
         "mode": "bp",
-        "change": 84.0,
+        "change": 85.0,
         "direction": "up",
         "rank": 15,
         "n_years": 64,
         "first_year": 1963,
-        "median_prior": 4.0,
+        "median_prior": 10.0,
         "tied_with": [],
         "years_more_extreme": [
           {
-            "year": 1980,
-            "change": 231.0
+            "year": 2022,
+            "change": 223.0
           },
           {
-            "year": 2022,
-            "change": 216.0
+            "year": 1980,
+            "change": 202.0
           },
           {
             "year": 1994,
-            "change": 197.0
+            "change": 202.0
           },
           {
             "year": 1999,
-            "change": 173.0
+            "change": 176.0
           },
           {
-            "year": 1987,
-            "change": 165.0
+            "year": 1981,
+            "change": 171.0
           },
           {
             "year": 1969,
-            "change": 163.0
+            "change": 166.0
           },
           {
-            "year": 1983,
-            "change": 147.0
+            "year": 1987,
+            "change": 160.0
           },
           {
             "year": 2009,
-            "change": 144.0
+            "change": 152.0
           }
         ]
       },
       "shock": {
-        "change_12m_pp": 0.86,
+        "change_12m_pp": 0.85,
         "side": "high",
-        "share_of_days_pct": 19.0,
+        "share_of_days_pct": 19.3,
         "history_start": "1963-01-02",
         "current_run_start": "2026-09-10",
         "n_briefer_excluded": 1,
         "briefer_excluded_starts": [
-          "1990-10-10"
+          "1990-08-24"
         ],
         "track": [
           {
@@ -4443,20 +4447,20 @@
             "overlapping": []
           },
           {
-            "entry": "1967-12-14",
+            "entry": "1967-12-13",
             "spx_12m": {
-              "return_pct": 12.2,
+              "return_pct": 12.8,
               "worst_drawdown_pct": -9.3
             },
             "recession_24m": {
               "status": "no"
             },
-            "fed_funds_at_entry": 4.63,
-            "fed_funds_change_next_12m": 1.5,
-            "end": "1968-06-10",
-            "n_obs": 110,
+            "fed_funds_at_entry": 4.5,
+            "fed_funds_change_next_12m": 1.63,
+            "end": "1968-06-11",
+            "n_obs": 116,
             "change_at_extreme_pp": 1.46,
-            "level_at_entry": 5.7,
+            "level_at_entry": 5.71,
             "overlapping": []
           },
           {
@@ -4474,7 +4478,7 @@
             "fed_funds_at_entry": 9.0,
             "fed_funds_change_next_12m": -1.5,
             "end": "1970-08-21",
-            "n_obs": 246,
+            "n_obs": 248,
             "change_at_extreme_pp": 2.03,
             "level_at_entry": 6.57,
             "overlapping": [
@@ -4496,7 +4500,7 @@
             "fed_funds_at_entry": 8.25,
             "fed_funds_change_next_12m": 2.96,
             "end": "1974-12-05",
-            "n_obs": 131,
+            "n_obs": 137,
             "change_at_extreme_pp": 1.42,
             "level_at_entry": 6.92,
             "overlapping": [
@@ -4515,7 +4519,7 @@
             "fed_funds_at_entry": 6.51,
             "fed_funds_change_next_12m": 2.47,
             "end": "1982-06-29",
-            "n_obs": 823,
+            "n_obs": 826,
             "change_at_extreme_pp": 4.76,
             "level_at_entry": 7.74,
             "overlapping": [
@@ -4534,8 +4538,8 @@
             },
             "fed_funds_at_entry": 9.67,
             "fed_funds_change_next_12m": 0.35,
-            "end": "1984-10-09",
-            "n_obs": 216,
+            "end": "1984-10-16",
+            "n_obs": 220,
             "change_at_extreme_pp": 3.36,
             "level_at_entry": 11.59,
             "overlapping": []
@@ -4571,7 +4575,7 @@
             "fed_funds_at_entry": 3.62,
             "fed_funds_change_next_12m": 2.46,
             "end": "1995-03-09",
-            "n_obs": 228,
+            "n_obs": 230,
             "change_at_extreme_pp": 2.54,
             "level_at_entry": 7.16,
             "overlapping": [
@@ -4590,7 +4594,7 @@
             "fed_funds_at_entry": 5.25,
             "fed_funds_change_next_12m": 0.33,
             "end": "1997-01-31",
-            "n_obs": 25,
+            "n_obs": 29,
             "change_at_extreme_pp": 1.04,
             "level_at_entry": 7.03,
             "overlapping": []
@@ -4610,7 +4614,7 @@
             "fed_funds_at_entry": 5.37,
             "fed_funds_change_next_12m": 1.14,
             "end": "2000-05-24",
-            "n_obs": 166,
+            "n_obs": 168,
             "change_at_extreme_pp": 2.09,
             "level_at_entry": 5.95,
             "overlapping": [
@@ -4666,7 +4670,7 @@
             "fed_funds_at_entry": 0.12,
             "fed_funds_change_next_12m": 0.06,
             "end": "2010-04-23",
-            "n_obs": 68,
+            "n_obs": 69,
             "change_at_extreme_pp": 1.69,
             "level_at_entry": 3.48,
             "overlapping": []
@@ -4682,8 +4686,8 @@
             },
             "fed_funds_at_entry": 0.1,
             "fed_funds_change_next_12m": 0.0,
-            "end": "2014-05-02",
-            "n_obs": 159,
+            "end": "2014-05-05",
+            "n_obs": 161,
             "change_at_extreme_pp": 1.38,
             "level_at_entry": 2.52,
             "overlapping": [
@@ -4710,9 +4714,9 @@
             ]
           },
           {
-            "entry": "2021-03-09",
+            "entry": "2021-03-08",
             "spx_12m": {
-              "return_pct": 10.4,
+              "return_pct": 9.1,
               "worst_drawdown_pct": -13.0
             },
             "recession_24m": {
@@ -4721,9 +4725,9 @@
             "fed_funds_at_entry": 0.07,
             "fed_funds_change_next_12m": 0.01,
             "end": "2024-05-31",
-            "n_obs": 407,
+            "n_obs": 417,
             "change_at_extreme_pp": 2.77,
-            "level_at_entry": 1.55,
+            "level_at_entry": 1.59,
             "overlapping": [
               "2022-23 inflation-shock hiking cycle"
             ]
@@ -4738,60 +4742,60 @@
           "n_recession_no": 12,
           "n_recession_pending": 0,
           "n_recession_in_progress": 0,
-          "spx_12m_median_pct": 10.5,
+          "spx_12m_median_pct": 9.8,
           "n_distinct_recessions": 4
         }
       },
       "daily_move": {
-        "move": 4.0,
-        "share_at_least_this_big_pct": 43.7,
-        "share_at_least_this_big_30y_pct": 48.5,
-        "one_in_n_days": 2,
+        "move": 1.0,
+        "share_at_least_this_big_pct": 88.3,
+        "share_at_least_this_big_30y_pct": 92.2,
+        "one_in_n_days": 1,
         "history_start": "1962-01-03"
       }
     },
     "ust_30y": {
       "ytd": {
         "mode": "bp",
-        "change": 57.0,
+        "change": 58.0,
         "direction": "up",
         "rank": 14,
         "n_years": 44,
         "first_year": 1978,
-        "median_prior": 1.0,
+        "median_prior": -1.0,
         "tied_with": [],
         "years_more_extreme": [
           {
-            "year": 1980,
-            "change": 211.0
-          },
-          {
             "year": 2009,
-            "change": 187.0
+            "change": 192.0
           },
           {
             "year": 2022,
-            "change": 184.0
+            "change": 192.0
           },
           {
             "year": 1981,
-            "change": 157.0
+            "change": 187.0
           },
           {
-            "year": 1987,
-            "change": 152.0
+            "year": 1980,
+            "change": 182.0
           },
           {
             "year": 1994,
-            "change": 149.0
+            "change": 150.0
           },
           {
             "year": 1983,
-            "change": 148.0
+            "change": 143.0
+          },
+          {
+            "year": 1987,
+            "change": 142.0
           },
           {
             "year": 1999,
-            "change": 137.0
+            "change": 139.0
           }
         ]
       },
@@ -5015,33 +5019,33 @@
     "tips_10y_real": {
       "ytd": {
         "mode": "bp",
-        "change": 91.0,
+        "change": 93.0,
         "direction": "up",
         "rank": 3,
         "n_years": 23,
         "first_year": 2004,
-        "median_prior": 0.5,
+        "median_prior": -4.5,
         "tied_with": [],
         "years_more_extreme": [
           {
             "year": 2022,
-            "change": 239.0
+            "change": 252.0
           },
           {
             "year": 2013,
-            "change": 139.0
+            "change": 140.0
           }
         ]
       },
       "shock": {
-        "change_12m_pp": 0.96,
+        "change_12m_pp": 0.92,
         "side": "high",
-        "share_of_days_pct": 10.6,
+        "share_of_days_pct": 11.4,
         "history_start": "2004-01-02",
-        "current_run_start": "2026-09-16",
+        "current_run_start": "2026-09-11",
         "n_briefer_excluded": 1,
         "briefer_excluded_starts": [
-          "2006-06-23"
+          "2006-06-01"
         ],
         "track": [
           {
@@ -5056,8 +5060,8 @@
             },
             "fed_funds_at_entry": 0.95,
             "fed_funds_change_next_12m": -0.84,
-            "end": "2009-03-11",
-            "n_obs": 22,
+            "end": "2009-03-12",
+            "n_obs": 29,
             "change_at_extreme_pp": 1.53,
             "level_at_entry": 3.02,
             "overlapping": [
@@ -5075,8 +5079,8 @@
             },
             "fed_funds_at_entry": 0.1,
             "fed_funds_change_next_12m": 0.0,
-            "end": "2014-05-06",
-            "n_obs": 212,
+            "end": "2014-05-12",
+            "n_obs": 220,
             "change_at_extreme_pp": 1.64,
             "level_at_entry": 0.46,
             "overlapping": [
@@ -5084,18 +5088,18 @@
             ]
           },
           {
-            "entry": "2022-05-05",
+            "entry": "2022-05-02",
             "spx_12m": {
-              "return_pct": -0.3,
+              "return_pct": -0.9,
               "worst_drawdown_pct": -16.9
             },
             "recession_24m": {
               "status": "no"
             },
-            "fed_funds_at_entry": 0.83,
-            "fed_funds_change_next_12m": 4.25,
-            "end": "2024-05-03",
-            "n_obs": 339,
+            "fed_funds_at_entry": 0.33,
+            "fed_funds_change_next_12m": 4.5,
+            "end": "2024-05-10",
+            "n_obs": 359,
             "change_at_extreme_pp": 2.87,
             "level_at_entry": 0.18,
             "overlapping": [
@@ -5125,8 +5129,8 @@
       "side_b": "low",
       "today": {
         "tips_10y_real": {
-          "obs_date": "2026-12-18",
-          "value": 2.84
+          "obs_date": "2026-12-22",
+          "value": 2.86
         },
         "baa_10y_spread": {
           "obs_date": "2026-11-20",
@@ -5420,60 +5424,60 @@
   "market_history": {
     "spx": {
       "label": "S&P 500",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-23",
       "history_start": "1927-12-30",
       "years": 99.0,
       "move": {
-        "pct": 0.655,
+        "pct": 0.825,
         "direction": "up",
-        "share_days_at_least_this_big_all_pct": 21.1,
-        "share_days_at_least_this_big_recent_pct": 23.33,
-        "per_year_recent": 58.7,
-        "n_recent": 1760,
+        "share_days_at_least_this_big_all_pct": 16.31,
+        "share_days_at_least_this_big_recent_pct": 18.41,
+        "per_year_recent": 46.3,
+        "n_recent": 1389,
         "recent_window_years": 30,
         "in_tail": false,
-        "count_this_year_incl_today": 54,
+        "count_this_year_incl_today": 36,
         "last_at_least_this_big": {
           "date": "2026-12-18",
           "pct": 1.455,
-          "sessions_ago": 1
+          "sessions_ago": 3
         }
       },
       "record": {
-        "pct_below_record": -6.008,
+        "pct_below_record": -5.634,
         "record_close": 7818.9302,
         "record_date": "2026-10-06",
         "stale": false
       },
       "ytd": {
         "mode": "pct",
-        "change": 7.36,
+        "change": 7.79,
         "direction": "up",
         "rank": 57,
         "n_years": 99,
         "first_year": 1928,
-        "median_prior": 11.11,
+        "median_prior": 11.19,
         "tied_with": [],
         "years_more_extreme": [
           {
             "year": 1954,
-            "change": 42.6
+            "change": 42.56
           },
           {
             "year": 1933,
-            "change": 38.01
+            "change": 42.49
           },
           {
             "year": 1935,
-            "change": 35.58
+            "change": 36.42
           },
           {
             "year": 1958,
-            "change": 35.21
+            "change": 33.58
           },
           {
             "year": 1995,
-            "change": 32.93
+            "change": 33.24
           },
           {
             "year": 1928,
@@ -5481,11 +5485,11 @@
           },
           {
             "year": 1975,
-            "change": 29.52
+            "change": 29.42
           },
           {
             "year": 2019,
-            "change": 28.5
+            "change": 28.61
           }
         ]
       },
@@ -5509,172 +5513,176 @@
     },
     "ndx": {
       "label": "Nasdaq Composite",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-23",
       "history_start": "1971-02-05",
       "years": 55.9,
       "move": {
-        "pct": 0.519,
+        "pct": 1.144,
         "direction": "up",
-        "share_days_at_least_this_big_all_pct": 29.31,
-        "share_days_at_least_this_big_recent_pct": 34.17,
-        "per_year_recent": 85.9,
-        "n_recent": 2578,
+        "share_days_at_least_this_big_all_pct": 11.82,
+        "share_days_at_least_this_big_recent_pct": 17.44,
+        "per_year_recent": 43.9,
+        "n_recent": 1316,
         "recent_window_years": 30,
         "in_tail": false,
-        "count_this_year_incl_today": 85,
+        "count_this_year_incl_today": 49,
         "last_at_least_this_big": {
           "date": "2026-12-18",
           "pct": 1.916,
-          "sessions_ago": 1
+          "sessions_ago": 3
         }
       },
       "record": {
-        "pct_below_record": -9.357,
+        "pct_below_record": -9.315,
         "record_close": 27599.7891,
         "record_date": "2026-10-06",
         "stale": false
       },
       "ytd": {
         "mode": "pct",
-        "change": 7.64,
+        "change": 7.69,
         "direction": "up",
         "rank": 37,
         "n_years": 55,
         "first_year": 1972,
-        "median_prior": 14.48,
+        "median_prior": 14.6,
         "tied_with": [],
         "years_more_extreme": [
           {
             "year": 1999,
-            "change": 78.37
+            "change": 81.03
           },
           {
             "year": 2003,
-            "change": 46.09
+            "change": 47.87
           },
           {
             "year": 1991,
-            "change": 43.33
-          },
-          {
-            "year": 2023,
-            "change": 42.97
-          },
-          {
-            "year": 2020,
-            "change": 42.02
+            "change": 45.51
           },
           {
             "year": 2009,
-            "change": 41.89
+            "change": 43.92
+          },
+          {
+            "year": 2023,
+            "change": 43.25
+          },
+          {
+            "year": 2020,
+            "change": 42.33
           },
           {
             "year": 1995,
-            "change": 38.39
+            "change": 39.22
           },
           {
             "year": 1998,
-            "change": 36.15
+            "change": 38.35
           }
         ]
       }
     },
     "wti": {
       "label": "WTI crude (front-month futures)",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-23",
       "history_start": "2000-08-22",
       "years": 26.3,
       "move": {
-        "pct": 0.849,
-        "direction": "up",
-        "share_days_at_least_this_big_all_pct": 34.22,
-        "share_days_at_least_this_big_recent_pct": 34.22,
-        "per_year_recent": 86.4,
-        "n_recent": 2272,
+        "pct": -3.616,
+        "direction": "down",
+        "share_days_at_least_this_big_all_pct": 5.74,
+        "share_days_at_least_this_big_recent_pct": 5.74,
+        "per_year_recent": 14.5,
+        "n_recent": 381,
         "recent_window_years": 26.3,
-        "in_tail": false,
-        "count_this_year_incl_today": 104,
+        "in_tail": true,
+        "count_this_year_incl_today": 28,
         "last_at_least_this_big": {
-          "date": "2026-12-17",
-          "pct": 4.046,
-          "sessions_ago": 2
+          "date": "2026-12-11",
+          "pct": -5.75,
+          "sessions_ago": 8
         }
       },
       "record": {
-        "pct_below_record": -43.602,
+        "pct_below_record": -44.05,
         "record_close": 145.29,
         "record_date": "2008-07-03",
         "stale": true
       },
       "ytd": {
         "mode": "pct",
-        "change": 42.7,
+        "change": 41.57,
         "direction": "up",
-        "rank": 5,
+        "rank": 6,
         "n_years": 26,
         "first_year": 2001,
-        "median_prior": 5.83,
+        "median_prior": 5.78,
         "tied_with": [],
         "years_more_extreme": [
           {
             "year": 2009,
-            "change": 62.49
+            "change": 71.91
+          },
+          {
+            "year": 2002,
+            "change": 60.03
           },
           {
             "year": 2007,
             "change": 52.84
           },
           {
-            "year": 2002,
-            "change": 52.72
+            "year": 2021,
+            "change": 52.08
           },
           {
-            "year": 2021,
-            "change": 46.58
+            "year": 2016,
+            "change": 43.14
           }
         ]
       }
     },
     "gold": {
       "label": "Gold (front-month futures)",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-23",
       "history_start": "2000-08-29",
       "years": 26.3,
       "move": {
-        "pct": -1.142,
-        "direction": "down",
-        "share_days_at_least_this_big_all_pct": 11.11,
-        "share_days_at_least_this_big_recent_pct": 11.11,
-        "per_year_recent": 28.0,
-        "n_recent": 737,
+        "pct": 0.313,
+        "direction": "up",
+        "share_days_at_least_this_big_all_pct": 37.33,
+        "share_days_at_least_this_big_recent_pct": 37.33,
+        "per_year_recent": 94.2,
+        "n_recent": 2477,
         "recent_window_years": 26.3,
-        "in_tail": true,
-        "count_this_year_incl_today": 57,
+        "in_tail": false,
+        "count_this_year_incl_today": 104,
         "last_at_least_this_big": {
-          "date": "2026-12-18",
-          "pct": -1.518,
-          "sessions_ago": 1
+          "date": "2026-12-17",
+          "pct": 2.633,
+          "sessions_ago": 4
         }
       },
       "record": {
-        "pct_below_record": -31.635,
+        "pct_below_record": -31.961,
         "record_close": 5318.3999,
         "record_date": "2026-01-29",
         "stale": false
       },
       "ytd": {
         "mode": "pct",
-        "change": -15.94,
+        "change": -16.34,
         "direction": "down",
         "rank": 2,
         "n_years": 26,
         "first_year": 2001,
-        "median_prior": 12.33,
+        "median_prior": 12.92,
         "tied_with": [],
         "years_more_extreme": [
           {
             "year": 2013,
-            "change": -28.05
+            "change": -28.45
           }
         ]
       }
@@ -5747,9 +5755,9 @@
       {
         "key": "spx",
         "label": "S&P 500",
-        "as_of": "2026-12-21",
-        "three_year_return_pct": 54.8,
-        "pct_rank_all_time": 83.9,
+        "as_of": "2026-12-23",
+        "three_year_return_pct": 55.2,
+        "pct_rank_all_time": 84.1,
         "history_start": "1930-12-30",
         "peak_1997_2000": {
           "date": "1999-07-16",
@@ -5759,9 +5767,9 @@
       {
         "key": "ndx",
         "label": "Nasdaq Composite",
-        "as_of": "2026-12-21",
-        "three_year_return_pct": 67.2,
-        "pct_rank_all_time": 75.0,
+        "as_of": "2026-12-23",
+        "three_year_return_pct": 66.9,
+        "pct_rank_all_time": 74.7,
         "history_start": "1974-02-05",
         "peak_1997_2000": {
           "date": "2000-03-24",
@@ -5782,14 +5790,14 @@
           "value": 5.04
         },
         "now": {
-          "date": "2026-12-21",
-          "value": 5.02
+          "date": "2026-12-23",
+          "value": 5.03
         },
-        "gap": -0.02,
+        "gap": -0.01,
         "pct_then": 46.7,
-        "pct_now": 46.4,
+        "pct_now": 46.5,
         "pct30_then": 83.9,
-        "pct30_now": 83.6,
+        "pct30_now": 83.7,
         "similar": true
       },
       {
@@ -5801,10 +5809,10 @@
           "value": 5.25
         },
         "now": {
-          "date": "2026-12-18",
-          "value": 4.18
+          "date": "2026-12-22",
+          "value": 4.17
         },
-        "gap": -1.07,
+        "gap": -1.08,
         "pct_then": 62.7,
         "pct_now": 49.5,
         "pct30_then": 84.6,
@@ -5820,14 +5828,14 @@
           "value": 0.17
         },
         "now": {
-          "date": "2026-12-21",
-          "value": 0.16
+          "date": "2026-12-23",
+          "value": 0.17
         },
-        "gap": -0.01,
+        "gap": 0.0,
         "pct_then": 23.8,
-        "pct_now": 23.2,
+        "pct_now": 23.8,
         "pct30_then": 23.3,
-        "pct30_now": 22.3,
+        "pct30_now": 23.3,
         "similar": true
       },
       {
@@ -5839,7 +5847,7 @@
           "value": 0.06
         },
         "now": {
-          "date": "2026-12-21",
+          "date": "2026-12-23",
           "value": 0.57
         },
         "gap": 0.51,
@@ -5858,12 +5866,12 @@
           "value": 2.65
         },
         "now": {
-          "date": "2026-12-18",
-          "value": 2.84
+          "date": "2026-12-22",
+          "value": 2.86
         },
-        "gap": 0.19,
+        "gap": 0.21,
         "pct_then": 98.4,
-        "pct_now": 99.3,
+        "pct_now": 99.4,
         "pct30_then": null,
         "pct30_now": null,
         "similar": true
@@ -5877,12 +5885,12 @@
           "value": 2.39
         },
         "now": {
-          "date": "2026-12-18",
-          "value": 2.14
+          "date": "2026-12-22",
+          "value": 2.16
         },
-        "gap": -0.25,
+        "gap": -0.23,
         "pct_then": 79.9,
-        "pct_now": 41.3,
+        "pct_now": 43.3,
         "pct30_then": null,
         "pct30_now": null,
         "similar": false
@@ -5934,14 +5942,14 @@
           "value": 0.0
         },
         "now": {
-          "date": "2026-12-21",
-          "value": -6.008
+          "date": "2026-12-23",
+          "value": -5.634
         },
-        "gap": -6.008,
+        "gap": -5.634,
         "pct_then": 100.0,
-        "pct_now": 60.7,
+        "pct_now": 61.8,
         "pct30_then": 100.0,
-        "pct30_now": 51.8,
+        "pct30_now": 52.8,
         "similar": false
       },
       {
@@ -5960,7 +5968,7 @@
         "pct_then": 41.2,
         "pct_now": 50.7,
         "pct30_then": 76.6,
-        "pct30_now": 91.3,
+        "pct30_now": 91.4,
         "similar": true
       }
     ],
@@ -5973,8 +5981,8 @@
       "tier": 1,
       "years_since": 19.4,
       "series": "ust_10y",
-      "sentence": "The 10-year Treasury yield (5.02%) first reached this level on Sep 23 and has been there on 31 of the 61 sessions since; before this run, the last time was Jul 2007. This run's high was 5.31% on Oct 5, last matched in May 2002. Today's reading is at or above the reading on 84 of every 100 days of the last 30 years, but about average (46th percentile) since 1962. Every reading in the 1970s and 1980s was at or above today's 5.02%.",
-      "email": "The 10-year Treasury yield (5.02%) first reached this level on Sep 23 and has been there on 31 of the 61 sessions since; before this run, the last time was Jul 2007. This run's high was 5.31% on Oct 5, last matched in May 2002. Today's reading is at or above the reading on 84 of every 100 days of the last 30 years, but about average (46th percentile) since 1962.",
+      "sentence": "The 10-year Treasury yield (5.03%) first reached this level on Sep 23 and has been there on 31 of the 63 sessions since; before this run, the last time was Jul 2007. This run's high was 5.31% on Oct 5, last matched in May 2002. Today's reading is at or above the reading on 84 of every 100 days of the last 30 years, but about average (47th percentile) since 1962. Every reading in the 1970s and 1980s was at or above today's 5.03%.",
+      "email": "The 10-year Treasury yield (5.03%) first reached this level on Sep 23 and has been there on 31 of the 63 sessions since; before this run, the last time was Jul 2007. This run's high was 5.31% on Oct 5, last matched in May 2002. Today's reading is at or above the reading on 84 of every 100 days of the last 30 years, but about average (47th percentile) since 1962.",
       "anchor_date": "2007-07-19"
     },
     {
@@ -5983,16 +5991,16 @@
       "tier": 1,
       "years_since": 18.1,
       "series": "tips_10y_real",
-      "sentence": "The 10-year TIPS real yield (2.84%, dated 12-18) first reached this level on Sep 24 and has been there on 27 of the 59 sessions since; before this run, the last time was Nov 2008 (during the 2007-09 Global Financial Crisis). This run's high was 2.95% on Oct 5, last matched in Nov 2008. Today's reading is at or above the reading on 99.2 of every 100 days since 2003. But TIPS only exist since 2003: the Cleveland Fed's model real rate, back to 1982, puts real rates at the 81st percentile of the last 30 years and the 54th since 1982 \u2014 high against the last 30 years, about average since 1982.",
-      "email": "The 10-year TIPS real yield (2.84%, dated 12-18) first reached this level on Sep 24 and has been there on 27 of the 59 sessions since; before this run, the last time was Nov 2008 (during the 2007-09 Global Financial Crisis). This run's high was 2.95% on Oct 5, last matched in Nov 2008. Today's reading is at or above the reading on 99.2 of every 100 days since 2003. But TIPS only exist since 2003: the Cleveland Fed's model real rate, back to 1982, puts real rates at the 81st percentile of the last 30 years and the 54th since 1982 \u2014 high against the last 30 years, about average since 1982.",
+      "sentence": "The 10-year TIPS real yield (2.86%, dated 12-22) first reached this level on Sep 28 and has been there on 26 of the 59 sessions since; before this run, the last time was Nov 2008 (during the 2007-09 Global Financial Crisis). This run's high was 2.95% on Oct 5, last matched in Nov 2008. Today's reading is at or above the reading on 99.3 of every 100 days since 2003. But TIPS only exist since 2003: the Cleveland Fed's model real rate, back to 1982, puts real rates at the 81st percentile of the last 30 years and the 54th since 1982 \u2014 high against the last 30 years, about average since 1982.",
+      "email": "The 10-year TIPS real yield (2.86%, dated 12-22) first reached this level on Sep 28 and has been there on 26 of the 59 sessions since; before this run, the last time was Nov 2008 (during the 2007-09 Global Financial Crisis). This run's high was 2.95% on Oct 5, last matched in Nov 2008. Today's reading is at or above the reading on 99.3 of every 100 days since 2003. But TIPS only exist since 2003: the Cleveland Fed's model real rate, back to 1982, puts real rates at the 81st percentile of the last 30 years and the 54th since 1982 \u2014 high against the last 30 years, about average since 1982.",
       "anchor_date": "2008-11-24"
     },
     {
       "id": "pace:ust_2y",
       "family": "pace",
       "tier": 3,
-      "sentence": "The 2-year Treasury yield is up 139bp this year \u2014 the 10th-largest rise through this date in 50 years (bigger: 2022 +348bp, 1994 +333bp, 1980 +282bp, \u2026). Over the last 12 months it is up 1.38 points; a 12-month rise at least that big has started 8 times since 1977. Measured from each start, the S&P 500 (price only) was lower a year later in 3 of 8 (any 12-month stretch since 1962: 24.4%), and a recession began within two years in 2 of 8 (any two-year stretch since 1962 outside a recession: 27.4%).",
-      "email": "The 2-year Treasury yield is up 139bp this year \u2014 the 10th-largest rise through this date in 50 years (bigger: 2022 +348bp, 1994 +333bp, 1980 +282bp, \u2026)."
+      "sentence": "The 2-year Treasury yield is up 139bp this year \u2014 the 9th-largest rise through this date in 50 years (bigger: 2022 +358bp, 1994 +349bp, 1978 +274bp, \u2026). Over the last 12 months it is up 1.38 points; a 12-month rise at least that big has started 8 times since 1977. Measured from each start, the S&P 500 (price only) was lower a year later in 3 of 8 (any 12-month stretch since 1962: 24.4%), and a recession began within two years in 2 of 8 (any two-year stretch since 1962 outside a recession: 27.4%).",
+      "email": "The 2-year Treasury yield is up 139bp this year \u2014 the 9th-largest rise through this date in 50 years (bigger: 2022 +358bp, 1994 +349bp, 1978 +274bp, \u2026)."
     }
   ]
 }
