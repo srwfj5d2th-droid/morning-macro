@@ -180,11 +180,15 @@ Opened 2026-10-09 (Jacob, live: "I still didn't see in the morning macro a deepe
   up one short of Bloomberg's 53 (the long-run file agrees with Bloomberg).
   Backfill the cells from the history files (a fill, never an overwrite) and
   check other Yahoo columns for the same gap.
-- [ ] **FRED DFII10 stalls recur** (2026-09-09, 2026-10-13, 2026-10-14). The
-  10Y TIPS real yield lagged its sibling series by 2+ trading days three
-  times, failing the run closed each time while T10YIE had posted. Review
-  whether its freshness contract (`TIER1_MAX_LAG`) or source needs changing;
-  do not change it silently.
+- [ ] **FRED DFII10 stalls recur** (2026-09-09, 2026-10-13, 2026-10-14,
+  2026-12-25). The 10Y TIPS real yield lagged its sibling series by 2+
+  trading days four times, failing the run closed each time while T10YIE
+  had posted. The 12-25 occurrence landed across the Christmas holiday week
+  (stuck at 2026-12-22 for three calendar days while every other Tier 1
+  series, including T10YIE, kept updating through 2026-12-24) — holidays
+  may be making an already-recurring vendor gap wider, not a new cause.
+  Review whether its freshness contract (`TIER1_MAX_LAG`) or source needs
+  changing; do not change it silently.
 - [ ] **Event-day claims on 8:30am releases can be pre-settled** (found
   2026-10-15). The run publishes around 6:30am ET using the prior day's
   close, so an overnight move can decide a close-to-close test before the

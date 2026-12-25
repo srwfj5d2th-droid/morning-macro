@@ -1,0 +1,44 @@
+Data pull failure — 2026-12-25 (Thursday, run fired for Friday, Christmas Day)
+
+pull_data.py --daily exited 2 (fail-closed, §4). row_date resolved to
+2026-12-24 (Wednesday, the last trading session — Thursday 2026-12-25 is a
+market holiday, so no new session to anchor on today). Validation failed
+on two Tier 1 series:
+
+  tips_10y_real: latest 2026-12-22 is 2 trading days stale (max 1)
+  bkeven_10y:    latest 2026-12-22 is 2 trading days stale (max 1)
+
+Everything else cleared: UST 3m/2y/10y/30y (FRED, dated 2026-12-22, within
+their 1-day lag allowance measured off 2026-12-24's row), HY OAS/IG OAS/SOFR
+(FRED, dated 2026-12-23, within their 2-day allowance), ON RRP (FRED, dated
+2026-12-24), and every Yahoo series — SPX/NDX/RUT, DXY, WTI/gold/copper,
+SPY/RSP/SMH — all dated 2026-12-24 (Wednesday's half-day close). fed_bs/tga
+carry forward from 2026-12-16 (weekly H.4.1/DTS, within their allowance).
+
+Root cause: FRED's DFII10 (10Y TIPS real yield) has not posted a value past
+2026-12-22 — a third consecutive calendar day without an update. This is
+the recurring DFII10-stall pattern already in backlog.md (first seen
+2026-09-09, then 2026-10-13/14), now landing across the Christmas holiday
+week: FRED's own cross-check series T10YIE (10Y breakeven, market-based)
+*did* update through 2026-12-24 (2.17%), confirming FRED itself is
+publishing fresh data today — DFII10 specifically is the one series not
+moving. bkeven_10y is derived as DGS10 − DFII10, so it inherits the same
+stall; there is no substitute source for tips_10y_real itself (§14).
+
+Per CLAUDE.md §4 ("a brief built on guessed numbers is worse than no
+brief"): no brief generated, no claims-ledger reconciliation (CL-0094 is
+the only open claim; its deadline is 2026-12-31, not due today, so nothing
+is lost by rolling it forward untouched), no movers scan, no curriculum
+segment taught.
+
+macro_series.csv received its normal append-only update regardless of the
+fail-closed result (pull_data.py writes before it validates): 2026-12-23's
+late-publishing HY OAS/IG OAS/SOFR cells filled in (3.55/0.96/4.19 — a
+fill, never an overwrite), and a new 2026-12-24 row added with the UST
+curve, ON RRP, and every Yahoo series that cleared; tips_10y_real,
+bkeven_10y, hy_oas, ig_oas, sofr, fed_bs, and tga on that new row remain
+blank pending their own lag.
+
+Next weekday run (Monday 2026-12-28) should retry normally; if DFII10 has
+backfilled 2026-12-23/24 by then, both the stale row and today's gap clear
+in one pass (fill, never overwrite).
