@@ -1,0 +1,45 @@
+Data pull failure — 2026-12-28 (Monday)
+
+pull_data.py --daily exited 2 (fail-closed, §4). row_date resolved to
+2026-12-24 (Wednesday's half-day close — markets were closed Thursday
+12-25 for Christmas, and 12-26/12-27 were the weekend, so Wednesday
+remains the last trading session). Validation failed on the same two
+Tier 1 series as the 12-25 notice:
+
+  tips_10y_real: latest 2026-12-22 is 2 trading days stale (max 1)
+  bkeven_10y:    latest 2026-12-22 is 2 trading days stale (max 1)
+
+Everything else cleared: UST 3m/2y/10y/30y (FRED, still dated 2026-12-22,
+within their 1-day lag allowance measured off the 2026-12-24 row), HY
+OAS/IG OAS/SOFR (FRED, dated 2026-12-23, within allowance), ON RRP (FRED,
+dated 2026-12-24), fed_bs/tga carry-forward (2026-12-16, within their
+weekly allowance), and every Yahoo series — SPX/NDX/RUT, DXY, WTI/gold/
+copper, SPY/RSP/SMH — dated 2026-12-24. DXY/WTI/gold/copper (continuously
+traded) also show live 2026-12-28 marks, but row_date stays pinned to the
+last session with a dated equity close per existing practice (§14,
+backlog's "blank S&P/Russell cells" note on row_date semantics).
+
+Root cause: unchanged from Friday's notice. FRED's DFII10 (10Y TIPS real
+yield) has not posted a value past 2026-12-22 — now five calendar days
+(12-23 through 12-27) and the second consecutive scheduled run to fail
+closed on exactly this series. FRED's own T10YIE (breakeven cross-check)
+has continued updating through 2026-12-24, confirming FRED generally is
+live — DFII10 specifically remains the one stuck series, and bkeven_10y
+(derived DGS10 − DFII10) inherits the stall with no substitute source
+anywhere in §14.
+
+Per CLAUDE.md §4 ("a brief built on guessed numbers is worse than no
+brief"): no analysis, no claims-ledger reconciliation (CL-0094 is the
+only open claim; deadline 2026-12-31, not due today, rolls forward
+untouched), no movers scan, no Monday calendar/constituents refresh, no
+curriculum segment. Updated backlog.md to log this as the stall's fifth
+occurrence and second in four calendar days.
+
+macro_series.csv received no new row this run (pull_data.py found no
+new cells to fill or append beyond what the 12-25 run already wrote for
+2026-12-23/24 — there is no new trading session since Wednesday).
+
+Next weekday run (Tuesday 2026-12-29) should retry normally; if DFII10
+has backfilled by then, the stale window clears in one pass (fill, never
+overwrite). If this reaches a third consecutive failed run, it should be
+raised at the next monthly review rather than left to recur indefinitely.
