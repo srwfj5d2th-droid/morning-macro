@@ -1,0 +1,43 @@
+Data pull failure — 2026-12-29 (Tuesday)
+
+pull_data.py --daily exited 2 (fail-closed, §4). row_date resolved to
+2026-12-28 (Monday's close — the first new trading session since
+Wednesday 12-24; Thursday 12-25 was the Christmas holiday, 12-26/12-27
+the weekend). Validation failed on the same two Tier 1 series as the
+12-25 and 12-28 notices:
+
+  tips_10y_real: latest 2026-12-24 is 2 trading days stale (max 1)
+  bkeven_10y:    latest 2026-12-24 is 2 trading days stale (max 1)
+
+Everything else cleared: UST 3m/2y/10y/30y (Treasury.gov par yield
+curve, dated 2026-12-28), HY OAS/IG OAS/SOFR (FRED, dated 2026-12-24,
+within their 2-day allowance), ON RRP (FRED), fed_bs/tga carry-forward
+(within weekly allowance), and every Yahoo series — SPX/NDX/RUT, DXY,
+WTI/gold/copper, SPY/RSP/SMH — dated 2026-12-28.
+
+Root cause: unchanged from the 12-25 and 12-28 notices. FRED's DFII10
+(10Y TIPS real yield) did move forward one observation since Monday's
+notice — from 2026-12-22 to 2026-12-24 — so it is not fully frozen, but
+it remains one full trading session behind every other Tier 1 series and
+still outside its 1-day lag allowance relative to today's 2026-12-28
+row_date. FRED's own T10YIE (breakeven cross-check) continues to post on
+time; DFII10 specifically is the one lagging series, and bkeven_10y
+(derived DGS10 − DFII10) inherits the stall with no substitute source
+anywhere in §14.
+
+Per CLAUDE.md §4 ("a brief built on guessed numbers is worse than no
+brief"): no analysis, no claims-ledger reconciliation (CL-0094 is the
+only open claim; deadline 2026-12-31, not due today, rolls forward
+untouched), no movers scan, no Monday calendar/constituents refresh
+(today is Tuesday, so this wasn't due anyway), no curriculum segment.
+
+macro_series.csv received a new row for 2026-12-28 this run (UST
+3m/2y/10y/30y, DXY, and every equity/commodity series filled), but
+tips_10y_real/bkeven_10y/hy_oas/ig_oas/sofr cells for that date are left
+blank — a fill, never a guess — to be completed on a later run once
+their sources post.
+
+This is the third consecutive scheduled run to fail closed on exactly
+this series (2026-12-25, 2026-12-28, 2026-12-29), matching the threshold
+the 12-28 notice set for raising it at the next monthly review rather
+than letting it keep recurring unaddressed. Logged in backlog.md.

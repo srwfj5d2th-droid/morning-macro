@@ -180,19 +180,25 @@ Opened 2026-10-09 (Jacob, live: "I still didn't see in the morning macro a deepe
   up one short of Bloomberg's 53 (the long-run file agrees with Bloomberg).
   Backfill the cells from the history files (a fill, never an overwrite) and
   check other Yahoo columns for the same gap.
-- [ ] **FRED DFII10 stalls recur** (2026-09-09, 2026-10-13, 2026-10-14,
-  2026-12-25, 2026-12-28). The 10Y TIPS real yield lagged its sibling
-  series by 2+ trading days five times, failing the run closed each time
-  while T10YIE had posted. The 12-25 and 12-28 occurrences are the same
-  stall, not two new ones: DFII10 has now sat stuck at 2026-12-22 across
-  both the Christmas holiday week and the following Monday's run — five
-  calendar days and counting, with every other Tier 1 series (T10YIE
-  included) continuing to update through 2026-12-24. Two consecutive
-  scheduled runs have now failed closed on exactly this. Review whether
-  its freshness contract (`TIER1_MAX_LAG`) or source needs changing; do
-  not change it silently. If Tuesday 2026-12-29 fails closed on the same
-  series a third straight time, raise it at the next monthly review rather
-  than let it keep recurring unaddressed.
+- [ ] **FRED DFII10 stalls recur — now three straight failed runs, flagged
+  for monthly review** (2026-09-09, 2026-10-13, 2026-10-14, 2026-12-25,
+  2026-12-28, 2026-12-29). The 10Y TIPS real yield lagged its sibling
+  series by 2+ trading days six times, failing the run closed each time
+  while T10YIE had posted on schedule. The 12-25/12-28/12-29 occurrences
+  are one continuing stall, not three new ones: DFII10 sat stuck at
+  2026-12-22 through the Christmas holiday week and Monday's run, then
+  crept forward to 2026-12-24 by Tuesday 12-29 — still one full session
+  behind every other Tier 1 series each time, never closing the gap.
+  Three consecutive scheduled runs (12-25, 12-28, 12-29) have now failed
+  closed on exactly this series, the threshold the 12-28 notice set for
+  raising it here rather than letting it recur indefinitely.
+  **Action for monthly review:** decide whether `tips_10y_real`/
+  `bkeven_10y`'s `TIER1_MAX_LAG` of 1 trading day is simply tighter than
+  FRED's real-world DFII10 publication lag (in which case loosen it
+  honestly, e.g. to 2, matching hy_oas/ig_oas/sofr) or whether a
+  substitute source should be added to §14; do not change the lag
+  silently outside that review. Until then, expect this to keep
+  recurring on normal weeks, not just holiday weeks.
 - [ ] **Event-day claims on 8:30am releases can be pre-settled** (found
   2026-10-15). The run publishes around 6:30am ET using the prior day's
   close, so an overnight move can decide a close-to-close test before the
