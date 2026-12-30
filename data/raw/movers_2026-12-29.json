@@ -1,0 +1,67 @@
+{
+ "row_date": "2026-12-29",
+ "scanned_at_utc": "2026-12-30T11:35:37.078000Z",
+ "universe": {
+  "sp500": 503,
+  "sp500_covered": 503,
+  "megacap": 50,
+  "megacap_covered": 50,
+  "missing": []
+ },
+ "thresholds": {
+  "sp500_pct": 4.0,
+  "megacap_pct": 2.5,
+  "sector_divergence_pp": 1.5
+ },
+ "name_candidates": [
+  {
+   "symbol": "MRNA",
+   "pct_1d": 6.89,
+   "close": 251.0,
+   "prev_close": 234.82,
+   "close_date": "2026-12-29",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "OKTA",
+   "pct_1d": 4.992,
+   "close": 242.5,
+   "prev_close": 230.97,
+   "close_date": "2026-12-29",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "MU",
+   "pct_1d": -4.544,
+   "close": 712.35,
+   "prev_close": 746.26,
+   "close_date": "2026-12-29",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "AKAM",
+   "pct_1d": 4.016,
+   "close": 122.0,
+   "prev_close": 117.29,
+   "close_date": "2026-12-29",
+   "screen": "sp500_4pct"
+  },
+  {
+   "symbol": "LRCX",
+   "pct_1d": -2.533,
+   "close": 181.22,
+   "prev_close": 185.93,
+   "close_date": "2026-12-29",
+   "screen": "megacap_2.5pct"
+  }
+ ],
+ "sector_candidates": [
+  {
+   "etf": "XLE",
+   "sector": "Energy",
+   "pct_1d": 1.3,
+   "spy_pct_1d": -0.313,
+   "divergence_pp": 1.613
+  }
+ ]
+}
